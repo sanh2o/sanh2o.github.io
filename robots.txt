@@ -5,7 +5,9 @@ Sitemap: https://sanh2o.github.io/sitemap.xml
 Sitemap: https://sanh2o.github.io/sitemaps/ans.xml
 Sitemap: https://sanh2o.github.io/sitemaps/anvitcare.xml
 Sitemap: https://sanh2o.github.io/sitemaps/canada-grid-sim.xml
+Sitemap: https://sanh2o.github.io/sitemaps/canada-healthcare-access.xml
 Sitemap: https://sanh2o.github.io/sitemaps/canada-logistics-sim.xml
+Sitemap: https://sanh2o.github.io/sitemaps/canada-no-vacancy.xml
 Sitemap: https://sanh2o.github.io/sitemaps/datapraz.xml
 Sitemap: https://sanh2o.github.io/sitemaps/drought-interp-lab.xml
 Sitemap: https://sanh2o.github.io/sitemaps/epistevid.xml
