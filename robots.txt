@@ -22,8 +22,11 @@ Sitemap: https://sanh2o.github.io/sitemaps/kar-kaaran.xml
 Sitemap: https://sanh2o.github.io/sitemaps/mahabus-routes.xml
 Sitemap: https://sanh2o.github.io/sitemaps/manufacturing-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/manufacturing-energy-atlas.xml
+Sitemap: https://sanh2o.github.io/sitemaps/money-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/mumbai-rail-sim.xml
+Sitemap: https://sanh2o.github.io/sitemaps/northline.xml
 Sitemap: https://sanh2o.github.io/sitemaps/Open-Data-Journey.xml
+Sitemap: https://sanh2o.github.io/sitemaps/opendrug-supply-radar.xml
 Sitemap: https://sanh2o.github.io/sitemaps/panchang-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/retro-engineering.xml
 Sitemap: https://sanh2o.github.io/ris-india/sitemap.xml
