@@ -17,16 +17,20 @@
   <sitemap><loc>https://sanh2o.github.io/sitemaps/ellora-kailasa-quarry-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/epistevid.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/exapas.github.io.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/generic-drug-cost-floor.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/global-flood-bench.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/green-steel-cbam-calculator.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/grid-atlas.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/heat-pump-vs-gas-canada.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/hospital-sim.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/humanoid-vs-specialized-roi.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/hydrofoil-corridors-india.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/india-bus-atlas.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/india-geo-harness.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/india-monsoon-water.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/india-rail-sim.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/kar-kaaran.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/last-mile-metro-feeder-india.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/magnetic-hill-ladakh-dem.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/mahabus-routes.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/manufacturing-atlas.xml</loc></sitemap>
@@ -50,6 +54,7 @@
   <sitemap><loc>https://sanh2o.github.io/sitemaps/solar-pump-water-paradox.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/suv-mass-lethality-physics.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/tunnel-vs-ghat-india.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/two-wheeler-battery-swap-india.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/urban-av-sim.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/worldsim.xml</loc></sitemap>
 </sitemapindex>

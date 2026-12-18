@@ -19,16 +19,20 @@ Sitemap: https://sanh2o.github.io/sitemaps/dry-dams-bc-hydro.xml
 Sitemap: https://sanh2o.github.io/sitemaps/ellora-kailasa-quarry-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/epistevid.xml
 Sitemap: https://sanh2o.github.io/sitemaps/exapas.github.io.xml
+Sitemap: https://sanh2o.github.io/sitemaps/generic-drug-cost-floor.xml
 Sitemap: https://sanh2o.github.io/sitemaps/global-flood-bench.xml
+Sitemap: https://sanh2o.github.io/sitemaps/green-steel-cbam-calculator.xml
 Sitemap: https://sanh2o.github.io/sitemaps/grid-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/heat-pump-vs-gas-canada.xml
 Sitemap: https://sanh2o.github.io/sitemaps/hospital-sim.xml
+Sitemap: https://sanh2o.github.io/sitemaps/humanoid-vs-specialized-roi.xml
 Sitemap: https://sanh2o.github.io/sitemaps/hydrofoil-corridors-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-bus-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-geo-harness.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-monsoon-water.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-rail-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/kar-kaaran.xml
+Sitemap: https://sanh2o.github.io/sitemaps/last-mile-metro-feeder-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/magnetic-hill-ladakh-dem.xml
 Sitemap: https://sanh2o.github.io/sitemaps/mahabus-routes.xml
 Sitemap: https://sanh2o.github.io/sitemaps/manufacturing-atlas.xml
@@ -52,5 +56,6 @@ Sitemap: https://sanh2o.github.io/sitemaps/sleeper-ev-trucks-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/solar-pump-water-paradox.xml
 Sitemap: https://sanh2o.github.io/sitemaps/suv-mass-lethality-physics.xml
 Sitemap: https://sanh2o.github.io/sitemaps/tunnel-vs-ghat-india.xml
+Sitemap: https://sanh2o.github.io/sitemaps/two-wheeler-battery-swap-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/urban-av-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/worldsim.xml
