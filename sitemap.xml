@@ -5,6 +5,7 @@
   <sitemap><loc>https://sanh2o.github.io/sitemaps/anvitcare.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/balcony-solar-payback-global.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/bc-ferry-electrification-vs-bridge.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/bc-housing-targets-scorecard.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-grid-sim.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-healthcare-access.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-logistics-sim.xml</loc></sitemap>
@@ -18,12 +19,15 @@
   <sitemap><loc>https://sanh2o.github.io/sitemaps/dry-dams-bc-hydro.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/ellora-kailasa-quarry-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/epistevid.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/ev-vs-ice-factory-bom-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/exapas.github.io.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/generic-drug-cost-floor.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/global-flood-bench.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/green-steel-cbam-calculator.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/grid-atlas.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/heat-pump-vs-gas-canada.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/highway-speed-limit-lethality-audit.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/hospital-er-bed-queue-physics.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/hospital-sim.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/humanoid-vs-specialized-roi.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/hydrofoil-corridors-india.xml</loc></sitemap>
@@ -40,6 +44,7 @@
   <sitemap><loc>https://sanh2o.github.io/sitemaps/manufacturing-energy-atlas.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/margagrid.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/money-atlas.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/monsoon-dam-siltation-clock.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/mumbai-rail-sim.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/northline.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/one-road-out-bc.xml</loc></sitemap>
@@ -48,6 +53,7 @@
   <sitemap><loc>https://sanh2o.github.io/sitemaps/panchang-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/parking-land-value-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/pumped-hydro-vs-bess-india.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/remote-diesel-microgrids-canada.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/retro-engineering.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/ris-india/sitemap.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/ropeway-corridors-india.xml</loc></sitemap>
