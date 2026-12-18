@@ -12,8 +12,10 @@ Sitemap: https://sanh2o.github.io/sitemaps/datapraz.xml
 Sitemap: https://sanh2o.github.io/sitemaps/drought-interp-lab.xml
 Sitemap: https://sanh2o.github.io/sitemaps/epistevid.xml
 Sitemap: https://sanh2o.github.io/sitemaps/exapas.github.io.xml
+Sitemap: https://sanh2o.github.io/sitemaps/global-flood-bench.xml
 Sitemap: https://sanh2o.github.io/sitemaps/grid-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/hospital-sim.xml
+Sitemap: https://sanh2o.github.io/sitemaps/hydrofoil-corridors-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-bus-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-geo-harness.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-monsoon-water.xml
