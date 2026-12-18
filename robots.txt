@@ -2,9 +2,11 @@ User-agent: *
 Allow: /
 
 Sitemap: https://sanh2o.github.io/sitemap.xml
+Sitemap: https://sanh2o.github.io/sitemaps/alberta-datacenter-grid-queue.xml
 Sitemap: https://sanh2o.github.io/sitemaps/ans.xml
 Sitemap: https://sanh2o.github.io/sitemaps/anvitcare.xml
 Sitemap: https://sanh2o.github.io/sitemaps/balcony-solar-payback-global.xml
+Sitemap: https://sanh2o.github.io/sitemaps/bc-ferry-electrification-vs-bridge.xml
 Sitemap: https://sanh2o.github.io/sitemaps/canada-grid-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/canada-healthcare-access.xml
 Sitemap: https://sanh2o.github.io/sitemaps/canada-logistics-sim.xml
@@ -13,11 +15,13 @@ Sitemap: https://sanh2o.github.io/sitemaps/cool-roof-vs-ac-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/datapraz.xml
 Sitemap: https://sanh2o.github.io/sitemaps/desal-vs-tanker-vs-rwh-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/drought-interp-lab.xml
+Sitemap: https://sanh2o.github.io/sitemaps/dry-dams-bc-hydro.xml
 Sitemap: https://sanh2o.github.io/sitemaps/ellora-kailasa-quarry-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/epistevid.xml
 Sitemap: https://sanh2o.github.io/sitemaps/exapas.github.io.xml
 Sitemap: https://sanh2o.github.io/sitemaps/global-flood-bench.xml
 Sitemap: https://sanh2o.github.io/sitemaps/grid-atlas.xml
+Sitemap: https://sanh2o.github.io/sitemaps/heat-pump-vs-gas-canada.xml
 Sitemap: https://sanh2o.github.io/sitemaps/hospital-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/hydrofoil-corridors-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-bus-atlas.xml
@@ -33,6 +37,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/margagrid.xml
 Sitemap: https://sanh2o.github.io/sitemaps/money-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/mumbai-rail-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/northline.xml
+Sitemap: https://sanh2o.github.io/sitemaps/one-road-out-bc.xml
 Sitemap: https://sanh2o.github.io/sitemaps/Open-Data-Journey.xml
 Sitemap: https://sanh2o.github.io/sitemaps/opendrug-supply-radar.xml
 Sitemap: https://sanh2o.github.io/sitemaps/panchang-audit.xml
