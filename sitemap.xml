@@ -2,12 +2,14 @@
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap><loc>https://sanh2o.github.io/sitemaps/ans.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/anvitcare.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/balcony-solar-payback-global.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-grid-sim.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-healthcare-access.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-logistics-sim.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-no-vacancy.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/datapraz.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/drought-interp-lab.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/ellora-kailasa-quarry-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/epistevid.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/exapas.github.io.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/global-flood-bench.xml</loc></sitemap>
@@ -19,9 +21,11 @@
   <sitemap><loc>https://sanh2o.github.io/sitemaps/india-monsoon-water.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/india-rail-sim.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/kar-kaaran.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/magnetic-hill-ladakh-dem.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/mahabus-routes.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/manufacturing-atlas.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/manufacturing-energy-atlas.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/margagrid.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/money-atlas.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/mumbai-rail-sim.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/northline.xml</loc></sitemap>
@@ -30,8 +34,11 @@
   <sitemap><loc>https://sanh2o.github.io/sitemaps/panchang-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/retro-engineering.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/ris-india/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/ropeway-corridors-india.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/samrat-yantra-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/root.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/setu.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/suv-mass-lethality-physics.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/urban-av-sim.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/worldsim.xml</loc></sitemap>
 </sitemapindex>
