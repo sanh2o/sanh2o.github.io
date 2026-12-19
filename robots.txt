@@ -39,6 +39,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/india-monsoon-water.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-rail-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/iron-pillar-vs-modern-corrosion.xml
 Sitemap: https://sanh2o.github.io/sitemaps/kar-kaaran.xml
+Sitemap: https://sanh2o.github.io/sitemaps/knowledge-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/last-mile-metro-feeder-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/magnetic-hill-ladakh-dem.xml
 Sitemap: https://sanh2o.github.io/sitemaps/mahabus-routes.xml
