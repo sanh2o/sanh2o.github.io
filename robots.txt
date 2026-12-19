@@ -3,6 +3,7 @@ Allow: /
 
 Sitemap: https://sanh2o.github.io/sitemap.xml
 Sitemap: https://sanh2o.github.io/sitemaps/alberta-datacenter-grid-queue.xml
+Sitemap: https://sanh2o.github.io/sitemaps/ancient-acoustics-physics-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/ans.xml
 Sitemap: https://sanh2o.github.io/sitemaps/anvitcare.xml
 Sitemap: https://sanh2o.github.io/sitemaps/balcony-solar-payback-global.xml
@@ -25,6 +26,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/ev-vs-ice-factory-bom-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/exapas.github.io.xml
 Sitemap: https://sanh2o.github.io/sitemaps/generic-drug-cost-floor.xml
 Sitemap: https://sanh2o.github.io/sitemaps/global-flood-bench.xml
+Sitemap: https://sanh2o.github.io/sitemaps/global-stair-code-divergence.xml
 Sitemap: https://sanh2o.github.io/sitemaps/green-steel-cbam-calculator.xml
 Sitemap: https://sanh2o.github.io/sitemaps/grid-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/heat-pump-vs-gas-canada.xml
@@ -37,6 +39,8 @@ Sitemap: https://sanh2o.github.io/sitemaps/india-bus-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-geo-harness.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-monsoon-water.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-rail-sim.xml
+Sitemap: https://sanh2o.github.io/sitemaps/indian-cinema-format-compression.xml
+Sitemap: https://sanh2o.github.io/sitemaps/indic-llm-token-tax.xml
 Sitemap: https://sanh2o.github.io/sitemaps/iron-pillar-vs-modern-corrosion.xml
 Sitemap: https://sanh2o.github.io/sitemaps/kar-kaaran.xml
 Sitemap: https://sanh2o.github.io/sitemaps/knowledge-atlas.xml
@@ -56,6 +60,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/opendrug-supply-radar.xml
 Sitemap: https://sanh2o.github.io/sitemaps/panchang-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/parking-land-value-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/pumped-hydro-vs-bess-india.xml
+Sitemap: https://sanh2o.github.io/sitemaps/rail-level-crossing-delay-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/remote-diesel-microgrids-canada.xml
 Sitemap: https://sanh2o.github.io/sitemaps/retro-engineering.xml
 Sitemap: https://sanh2o.github.io/ris-india/sitemap.xml
