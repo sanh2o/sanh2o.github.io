@@ -19,6 +19,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/cool-roof-vs-ac-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/datapraz.xml
 Sitemap: https://sanh2o.github.io/sitemaps/desal-vs-tanker-vs-rwh-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/drought-interp-lab.xml
+Sitemap: https://sanh2o.github.io/sitemaps/drug-shortage-contagion-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/dry-dams-bc-hydro.xml
 Sitemap: https://sanh2o.github.io/sitemaps/ellora-kailasa-quarry-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/epistevid.xml
@@ -40,6 +41,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/india-geo-harness.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-monsoon-water.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-rail-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/indian-cinema-format-compression.xml
+Sitemap: https://sanh2o.github.io/sitemaps/indian-rail-halt-energy-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/indic-llm-token-tax.xml
 Sitemap: https://sanh2o.github.io/sitemaps/iron-pillar-vs-modern-corrosion.xml
 Sitemap: https://sanh2o.github.io/sitemaps/kar-kaaran.xml
@@ -57,14 +59,17 @@ Sitemap: https://sanh2o.github.io/sitemaps/northline.xml
 Sitemap: https://sanh2o.github.io/sitemaps/one-road-out-bc.xml
 Sitemap: https://sanh2o.github.io/sitemaps/Open-Data-Journey.xml
 Sitemap: https://sanh2o.github.io/sitemaps/opendrug-supply-radar.xml
+Sitemap: https://sanh2o.github.io/sitemaps/ore-grade-rock-mountain-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/panchang-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/parking-land-value-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/pumped-hydro-vs-bess-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/rail-level-crossing-delay-audit.xml
+Sitemap: https://sanh2o.github.io/sitemaps/rain-gauge-blindspot-physics.xml
 Sitemap: https://sanh2o.github.io/sitemaps/remote-diesel-microgrids-canada.xml
 Sitemap: https://sanh2o.github.io/sitemaps/retro-engineering.xml
 Sitemap: https://sanh2o.github.io/ris-india/sitemap.xml
 Sitemap: https://sanh2o.github.io/sitemaps/ropeway-corridors-india.xml
+Sitemap: https://sanh2o.github.io/sitemaps/rural-er-closure-golden-hour.xml
 Sitemap: https://sanh2o.github.io/sitemaps/samrat-yantra-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/root.xml
 Sitemap: https://sanh2o.github.io/sitemaps/setu.xml
