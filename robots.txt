@@ -15,10 +15,12 @@ Sitemap: https://sanh2o.github.io/sitemaps/canada-healthcare-access.xml
 Sitemap: https://sanh2o.github.io/sitemaps/canada-logistics-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/canada-no-vacancy.xml
 Sitemap: https://sanh2o.github.io/sitemaps/canada-rural-parcel-density-cliff.xml
+Sitemap: https://sanh2o.github.io/sitemaps/canada-shrinking-household-illusion.xml
 Sitemap: https://sanh2o.github.io/sitemaps/cold-storage-spoilage-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/commute-time-vs-rent-frontier.xml
 Sitemap: https://sanh2o.github.io/sitemaps/cool-roof-vs-ac-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/curriculum-prerequisite-bottlenecks.xml
+Sitemap: https://sanh2o.github.io/sitemaps/dark-building-automation-myth.xml
 Sitemap: https://sanh2o.github.io/sitemaps/datapraz.xml
 Sitemap: https://sanh2o.github.io/sitemaps/desal-vs-tanker-vs-rwh-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/drought-interp-lab.xml
@@ -55,6 +57,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/indic-llm-token-tax.xml
 Sitemap: https://sanh2o.github.io/sitemaps/iron-pillar-vs-modern-corrosion.xml
 Sitemap: https://sanh2o.github.io/sitemaps/kar-kaaran.xml
 Sitemap: https://sanh2o.github.io/sitemaps/knowledge-atlas.xml
+Sitemap: https://sanh2o.github.io/sitemaps/language-ambiguity-clarity-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/last-mile-metro-feeder-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/magnetic-hill-ladakh-dem.xml
 Sitemap: https://sanh2o.github.io/sitemaps/mahabus-routes.xml
@@ -63,6 +66,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/manufacturing-energy-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/margagrid.xml
 Sitemap: https://sanh2o.github.io/sitemaps/money-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/monsoon-dam-siltation-clock.xml
+Sitemap: https://sanh2o.github.io/sitemaps/monsoon-whiplash-buffer-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/mumbai-rail-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/mumbai-suburban-dwell-cliff.xml
 Sitemap: https://sanh2o.github.io/sitemaps/northline.xml
@@ -76,6 +80,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/parking-land-value-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/pumped-hydro-vs-bess-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/rail-level-crossing-delay-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/rain-gauge-blindspot-physics.xml
+Sitemap: https://sanh2o.github.io/sitemaps/regulatory-certification-wall.xml
 Sitemap: https://sanh2o.github.io/sitemaps/remote-diesel-microgrids-canada.xml
 Sitemap: https://sanh2o.github.io/sitemaps/retro-engineering.xml
 Sitemap: https://sanh2o.github.io/ris-india/sitemap.xml
