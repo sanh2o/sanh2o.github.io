@@ -31,6 +31,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/exapas.github.io.xml
 Sitemap: https://sanh2o.github.io/sitemaps/food-miles-carbon-paradox.xml
 Sitemap: https://sanh2o.github.io/sitemaps/generic-drug-cost-floor.xml
 Sitemap: https://sanh2o.github.io/sitemaps/global-flood-bench.xml
+Sitemap: https://sanh2o.github.io/sitemaps/global-nitrate-unit-trap.xml
 Sitemap: https://sanh2o.github.io/sitemaps/global-stair-code-divergence.xml
 Sitemap: https://sanh2o.github.io/sitemaps/green-steel-cbam-calculator.xml
 Sitemap: https://sanh2o.github.io/sitemaps/grid-atlas.xml
@@ -70,6 +71,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/Open-Data-Journey.xml
 Sitemap: https://sanh2o.github.io/sitemaps/opendrug-supply-radar.xml
 Sitemap: https://sanh2o.github.io/sitemaps/ore-grade-rock-mountain-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/panchang-audit.xml
+Sitemap: https://sanh2o.github.io/sitemaps/panchang-festival-split-clock.xml
 Sitemap: https://sanh2o.github.io/sitemaps/parking-land-value-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/pumped-hydro-vs-bess-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/rail-level-crossing-delay-audit.xml
@@ -81,6 +83,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/ropeway-corridors-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/rural-er-closure-golden-hour.xml
 Sitemap: https://sanh2o.github.io/sitemaps/samrat-yantra-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/root.xml
+Sitemap: https://sanh2o.github.io/sitemaps/scientific-retraction-lag-clock.xml
 Sitemap: https://sanh2o.github.io/sitemaps/setu.xml
 Sitemap: https://sanh2o.github.io/sitemaps/sleeper-ev-trucks-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/solar-epbt-sand-to-sun.xml
@@ -90,4 +93,6 @@ Sitemap: https://sanh2o.github.io/sitemaps/suv-mass-lethality-physics.xml
 Sitemap: https://sanh2o.github.io/sitemaps/tunnel-vs-ghat-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/two-wheeler-battery-swap-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/urban-av-sim.xml
+Sitemap: https://sanh2o.github.io/sitemaps/working-capital-cash-illusion.xml
 Sitemap: https://sanh2o.github.io/sitemaps/worldsim.xml
+Sitemap: https://sanh2o.github.io/sitemaps/wrong-bottleneck-staffing-paradox.xml
