@@ -12,9 +12,11 @@
   <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-healthcare-access.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-logistics-sim.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-no-vacancy.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-rural-parcel-density-cliff.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/cold-storage-spoilage-india.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/commute-time-vs-rent-frontier.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/cool-roof-vs-ac-india.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/curriculum-prerequisite-bottlenecks.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/datapraz.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/desal-vs-tanker-vs-rwh-india.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/drought-interp-lab.xml</loc></sitemap>
@@ -38,10 +40,12 @@
   <sitemap><loc>https://sanh2o.github.io/sitemaps/humanoid-vs-specialized-roi.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/hydrofoil-corridors-india.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/india-bus-atlas.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/india-bus-srtu-vs-private.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/india-geo-harness.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/india-monsoon-water.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/india-rail-sim.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/india-solar-noon-timezone-audit.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/india-tax-act-rewrite-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/indian-cinema-format-compression.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/indian-rail-halt-energy-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/indic-llm-token-tax.xml</loc></sitemap>
@@ -77,6 +81,7 @@
   <sitemap><loc>https://sanh2o.github.io/sitemaps/root.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/setu.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/sleeper-ev-trucks-india.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/solar-epbt-sand-to-sun.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/solar-pump-water-paradox.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/stepwell-thermal-physics.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/suv-mass-lethality-physics.xml</loc></sitemap>

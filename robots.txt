@@ -14,9 +14,11 @@ Sitemap: https://sanh2o.github.io/sitemaps/canada-grid-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/canada-healthcare-access.xml
 Sitemap: https://sanh2o.github.io/sitemaps/canada-logistics-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/canada-no-vacancy.xml
+Sitemap: https://sanh2o.github.io/sitemaps/canada-rural-parcel-density-cliff.xml
 Sitemap: https://sanh2o.github.io/sitemaps/cold-storage-spoilage-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/commute-time-vs-rent-frontier.xml
 Sitemap: https://sanh2o.github.io/sitemaps/cool-roof-vs-ac-india.xml
+Sitemap: https://sanh2o.github.io/sitemaps/curriculum-prerequisite-bottlenecks.xml
 Sitemap: https://sanh2o.github.io/sitemaps/datapraz.xml
 Sitemap: https://sanh2o.github.io/sitemaps/desal-vs-tanker-vs-rwh-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/drought-interp-lab.xml
@@ -40,10 +42,12 @@ Sitemap: https://sanh2o.github.io/sitemaps/hospital-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/humanoid-vs-specialized-roi.xml
 Sitemap: https://sanh2o.github.io/sitemaps/hydrofoil-corridors-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-bus-atlas.xml
+Sitemap: https://sanh2o.github.io/sitemaps/india-bus-srtu-vs-private.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-geo-harness.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-monsoon-water.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-rail-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-solar-noon-timezone-audit.xml
+Sitemap: https://sanh2o.github.io/sitemaps/india-tax-act-rewrite-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/indian-cinema-format-compression.xml
 Sitemap: https://sanh2o.github.io/sitemaps/indian-rail-halt-energy-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/indic-llm-token-tax.xml
@@ -79,6 +83,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/samrat-yantra-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/root.xml
 Sitemap: https://sanh2o.github.io/sitemaps/setu.xml
 Sitemap: https://sanh2o.github.io/sitemaps/sleeper-ev-trucks-india.xml
+Sitemap: https://sanh2o.github.io/sitemaps/solar-epbt-sand-to-sun.xml
 Sitemap: https://sanh2o.github.io/sitemaps/solar-pump-water-paradox.xml
 Sitemap: https://sanh2o.github.io/sitemaps/stepwell-thermal-physics.xml
 Sitemap: https://sanh2o.github.io/sitemaps/suv-mass-lethality-physics.xml
