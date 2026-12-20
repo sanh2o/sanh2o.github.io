@@ -71,6 +71,16 @@ Sitemap: https://sanh2o.github.io/sitemaps/mumbai-rail-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/mumbai-suburban-dwell-cliff.xml
 Sitemap: https://sanh2o.github.io/sitemaps/northline.xml
 Sitemap: https://sanh2o.github.io/sitemaps/one-road-out-bc.xml
+Sitemap: https://sanh2o.github.io/sitemaps/open-calc-energy-grid.xml
+Sitemap: https://sanh2o.github.io/sitemaps/open-calc-finance-ops.xml
+Sitemap: https://sanh2o.github.io/sitemaps/open-calc-health-medicine.xml
+Sitemap: https://sanh2o.github.io/sitemaps/open-calc-industry-food.xml
+Sitemap: https://sanh2o.github.io/sitemaps/open-calc-language-culture.xml
+Sitemap: https://sanh2o.github.io/sitemaps/open-calc-law-governance.xml
+Sitemap: https://sanh2o.github.io/sitemaps/open-calc-mobility.xml
+Sitemap: https://sanh2o.github.io/sitemaps/open-calc-patterns-systems.xml
+Sitemap: https://sanh2o.github.io/sitemaps/open-calc-time-heritage.xml
+Sitemap: https://sanh2o.github.io/sitemaps/open-calc-water-climate.xml
 Sitemap: https://sanh2o.github.io/sitemaps/Open-Data-Journey.xml
 Sitemap: https://sanh2o.github.io/sitemaps/opendrug-supply-radar.xml
 Sitemap: https://sanh2o.github.io/sitemaps/ore-grade-rock-mountain-audit.xml
