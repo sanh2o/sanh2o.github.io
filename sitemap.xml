@@ -7,6 +7,7 @@
   <sitemap><loc>https://sanh2o.github.io/sitemaps/balcony-solar-payback-global.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/bc-ferry-electrification-vs-bridge.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/bc-housing-targets-scorecard.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-age-healthcare-spending-wave.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-grid-sim.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-healthcare-access.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-logistics-sim.xml</loc></sitemap>
@@ -23,11 +24,13 @@
   <sitemap><loc>https://sanh2o.github.io/sitemaps/epistevid.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/ev-vs-ice-factory-bom-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/exapas.github.io.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/food-miles-carbon-paradox.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/generic-drug-cost-floor.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/global-flood-bench.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/global-stair-code-divergence.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/green-steel-cbam-calculator.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/grid-atlas.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/grid-inertia-blackout-clock.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/heat-pump-vs-gas-canada.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/highway-speed-limit-lethality-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/hospital-er-bed-queue-physics.xml</loc></sitemap>
@@ -38,6 +41,7 @@
   <sitemap><loc>https://sanh2o.github.io/sitemaps/india-geo-harness.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/india-monsoon-water.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/india-rail-sim.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/india-solar-noon-timezone-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/indian-cinema-format-compression.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/indian-rail-halt-energy-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/indic-llm-token-tax.xml</loc></sitemap>
@@ -53,6 +57,7 @@
   <sitemap><loc>https://sanh2o.github.io/sitemaps/money-atlas.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/monsoon-dam-siltation-clock.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/mumbai-rail-sim.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/mumbai-suburban-dwell-cliff.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/northline.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/one-road-out-bc.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/Open-Data-Journey.xml</loc></sitemap>

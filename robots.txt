@@ -9,6 +9,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/anvitcare.xml
 Sitemap: https://sanh2o.github.io/sitemaps/balcony-solar-payback-global.xml
 Sitemap: https://sanh2o.github.io/sitemaps/bc-ferry-electrification-vs-bridge.xml
 Sitemap: https://sanh2o.github.io/sitemaps/bc-housing-targets-scorecard.xml
+Sitemap: https://sanh2o.github.io/sitemaps/canada-age-healthcare-spending-wave.xml
 Sitemap: https://sanh2o.github.io/sitemaps/canada-grid-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/canada-healthcare-access.xml
 Sitemap: https://sanh2o.github.io/sitemaps/canada-logistics-sim.xml
@@ -25,11 +26,13 @@ Sitemap: https://sanh2o.github.io/sitemaps/ellora-kailasa-quarry-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/epistevid.xml
 Sitemap: https://sanh2o.github.io/sitemaps/ev-vs-ice-factory-bom-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/exapas.github.io.xml
+Sitemap: https://sanh2o.github.io/sitemaps/food-miles-carbon-paradox.xml
 Sitemap: https://sanh2o.github.io/sitemaps/generic-drug-cost-floor.xml
 Sitemap: https://sanh2o.github.io/sitemaps/global-flood-bench.xml
 Sitemap: https://sanh2o.github.io/sitemaps/global-stair-code-divergence.xml
 Sitemap: https://sanh2o.github.io/sitemaps/green-steel-cbam-calculator.xml
 Sitemap: https://sanh2o.github.io/sitemaps/grid-atlas.xml
+Sitemap: https://sanh2o.github.io/sitemaps/grid-inertia-blackout-clock.xml
 Sitemap: https://sanh2o.github.io/sitemaps/heat-pump-vs-gas-canada.xml
 Sitemap: https://sanh2o.github.io/sitemaps/highway-speed-limit-lethality-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/hospital-er-bed-queue-physics.xml
@@ -40,6 +43,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/india-bus-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-geo-harness.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-monsoon-water.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-rail-sim.xml
+Sitemap: https://sanh2o.github.io/sitemaps/india-solar-noon-timezone-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/indian-cinema-format-compression.xml
 Sitemap: https://sanh2o.github.io/sitemaps/indian-rail-halt-energy-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/indic-llm-token-tax.xml
@@ -55,6 +59,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/margagrid.xml
 Sitemap: https://sanh2o.github.io/sitemaps/money-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/monsoon-dam-siltation-clock.xml
 Sitemap: https://sanh2o.github.io/sitemaps/mumbai-rail-sim.xml
+Sitemap: https://sanh2o.github.io/sitemaps/mumbai-suburban-dwell-cliff.xml
 Sitemap: https://sanh2o.github.io/sitemaps/northline.xml
 Sitemap: https://sanh2o.github.io/sitemaps/one-road-out-bc.xml
 Sitemap: https://sanh2o.github.io/sitemaps/Open-Data-Journey.xml
