@@ -6,9 +6,12 @@ Sitemap: https://sanh2o.github.io/sitemaps/alberta-datacenter-grid-queue.xml
 Sitemap: https://sanh2o.github.io/sitemaps/ancient-acoustics-physics-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/ans.xml
 Sitemap: https://sanh2o.github.io/sitemaps/anvitcare.xml
+Sitemap: https://sanh2o.github.io/sitemaps/apron-sim.xml
+Sitemap: https://sanh2o.github.io/sitemaps/ayurveda-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/balcony-solar-payback-global.xml
 Sitemap: https://sanh2o.github.io/sitemaps/bc-ferry-electrification-vs-bridge.xml
 Sitemap: https://sanh2o.github.io/sitemaps/bc-housing-targets-scorecard.xml
+Sitemap: https://sanh2o.github.io/sitemaps/bharata-bhasha-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/canada-age-healthcare-spending-wave.xml
 Sitemap: https://sanh2o.github.io/sitemaps/canada-grid-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/canada-healthcare-access.xml
@@ -30,6 +33,9 @@ Sitemap: https://sanh2o.github.io/sitemaps/ellora-kailasa-quarry-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/epistevid.xml
 Sitemap: https://sanh2o.github.io/sitemaps/ev-vs-ice-factory-bom-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/exapas.github.io.xml
+Sitemap: https://sanh2o.github.io/sitemaps/facility-atlas.xml
+Sitemap: https://sanh2o.github.io/sitemaps/farm-to-table-atlas.xml
+Sitemap: https://sanh2o.github.io/sitemaps/finance-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/food-miles-carbon-paradox.xml
 Sitemap: https://sanh2o.github.io/sitemaps/generic-drug-cost-floor.xml
 Sitemap: https://sanh2o.github.io/sitemaps/global-flood-bench.xml
@@ -52,9 +58,11 @@ Sitemap: https://sanh2o.github.io/sitemaps/india-rail-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-solar-noon-timezone-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-tax-act-rewrite-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/indian-cinema-format-compression.xml
+Sitemap: https://sanh2o.github.io/sitemaps/indian-cinema-observatory.xml
 Sitemap: https://sanh2o.github.io/sitemaps/indian-rail-halt-energy-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/indic-llm-token-tax.xml
 Sitemap: https://sanh2o.github.io/sitemaps/iron-pillar-vs-modern-corrosion.xml
+Sitemap: https://sanh2o.github.io/sitemaps/itat-case-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/kar-kaaran.xml
 Sitemap: https://sanh2o.github.io/sitemaps/knowledge-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/language-ambiguity-clarity-audit.xml
@@ -64,6 +72,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/mahabus-routes.xml
 Sitemap: https://sanh2o.github.io/sitemaps/manufacturing-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/manufacturing-energy-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/margagrid.xml
+Sitemap: https://sanh2o.github.io/sitemaps/medicine-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/money-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/monsoon-dam-siltation-clock.xml
 Sitemap: https://sanh2o.github.io/sitemaps/monsoon-whiplash-buffer-audit.xml
@@ -87,6 +96,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/ore-grade-rock-mountain-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/panchang-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/panchang-festival-split-clock.xml
 Sitemap: https://sanh2o.github.io/sitemaps/parking-land-value-audit.xml
+Sitemap: https://sanh2o.github.io/sitemaps/placebo-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/pumped-hydro-vs-bess-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/rail-level-crossing-delay-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/rain-gauge-blindspot-physics.xml
@@ -94,6 +104,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/regulatory-certification-wall.xml
 Sitemap: https://sanh2o.github.io/sitemaps/remote-diesel-microgrids-canada.xml
 Sitemap: https://sanh2o.github.io/sitemaps/retro-engineering.xml
 Sitemap: https://sanh2o.github.io/ris-india/sitemap.xml
+Sitemap: https://sanh2o.github.io/sitemaps/robot-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/ropeway-corridors-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/rural-er-closure-golden-hour.xml
 Sitemap: https://sanh2o.github.io/sitemaps/samrat-yantra-audit.xml
@@ -105,6 +116,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/solar-epbt-sand-to-sun.xml
 Sitemap: https://sanh2o.github.io/sitemaps/solar-pump-water-paradox.xml
 Sitemap: https://sanh2o.github.io/sitemaps/stepwell-thermal-physics.xml
 Sitemap: https://sanh2o.github.io/sitemaps/suv-mass-lethality-physics.xml
+Sitemap: https://sanh2o.github.io/sitemaps/terabharatframe.xml
 Sitemap: https://sanh2o.github.io/sitemaps/tunnel-vs-ghat-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/two-wheeler-battery-swap-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/urban-av-sim.xml
