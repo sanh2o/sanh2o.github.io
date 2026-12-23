@@ -2,6 +2,10 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sanh2o.github.io/global-flood-bench/</loc></url>
   <url><loc>https://sanh2o.github.io/global-flood-bench/extremes/</loc></url>
+  <url><loc>https://sanh2o.github.io/global-flood-bench/film/</loc></url>
+  <url><loc>https://sanh2o.github.io/global-flood-bench/gated/</loc></url>
+  <url><loc>https://sanh2o.github.io/global-flood-bench/papers/</loc></url>
+  <url><loc>https://sanh2o.github.io/global-flood-bench/phases/</loc></url>
   <url><loc>https://sanh2o.github.io/global-flood-bench/studies/</loc></url>
   <url><loc>https://sanh2o.github.io/global-flood-bench/watershed/</loc></url>
 </urlset>

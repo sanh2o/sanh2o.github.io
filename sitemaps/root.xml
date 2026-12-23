@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sanh2o.github.io/</loc></url>
+  <url><loc>https://sanh2o.github.io/tier/1/</loc></url>
+  <url><loc>https://sanh2o.github.io/tier/2/</loc></url>
+  <url><loc>https://sanh2o.github.io/tier/3/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/108-ambulance-isochrone/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/ac-24c-default-saving/</loc></url>
@@ -33,6 +36,7 @@
   <url><loc>https://sanh2o.github.io/wander/banana-ripening-chambers/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bank-branch-deserts/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bc-ferry-electrification-vs-bridge/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/bc-flood-map-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bc-glacier-peak-water/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bc-housing-targets-scorecard/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/benfords-law-audit-threshold/</loc></url>
@@ -43,10 +47,12 @@
   <url><loc>https://sanh2o.github.io/wander/board-marks-33-spike/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bond-duration-rate-shock-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/book-translation-asymmetry-map/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/border-crossing-backup/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/borewell-depth-power-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bystander-aed-survival-minute-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/canada-age-healthcare-spending-wave/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/canada-family-doctor-gap/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/canada-first-draft/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/canada-grid-sim/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/canada-healthcare-access/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/canada-india-remittance-fee/</loc></url>
@@ -55,12 +61,14 @@
   <url><loc>https://sanh2o.github.io/wander/canada-shrinking-household-illusion/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/canada-smoke-days/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/canadalogisticssim/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/car-insurance-inflation/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/cash-after-demonetisation/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/ceiling-fan-bldc-swap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/cement-bag-carbon/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/cheap-calorie-affordability-trap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/chess-elo-draw-death-curve/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/chocolate-coffee-altitude-squeeze/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/chokepointatlas/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/clean-cooking-firewood-hours-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/clinical-ai-prevalence-trap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/cloud-seeding-detectability/</loc></url>
@@ -93,6 +101,7 @@
   <url><loc>https://sanh2o.github.io/wander/droughtinterplab/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/drug-shortage-contagion-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/dry-dams-bc-hydro/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/dry-monsoon-india/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/dubbing-flow-map/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/eclipse-temple-closures/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/elevator-height-core-penalty/</loc></url>
@@ -114,6 +123,7 @@
   <url><loc>https://sanh2o.github.io/wander/food-miles-carbon-paradox/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/foot-overbridge-detour/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/football-penalty-game-theory-audit/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/forecast-ledger/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/fptp-vs-pr-seat-distortion-index/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/ganeshotsav-river-load/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/gazette-velocity/</loc></url>
@@ -139,6 +149,8 @@
   <url><loc>https://sanh2o.github.io/wander/heatstroke-undercount/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/herd-immunity-r0-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/highway-speed-limit-lethality-audit/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/hilbertskitchen/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/hilbertswardrobe/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/himalayan-glof-exposure/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/home-inverter-losses/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/hospital-er-bed-queue-physics/</loc></url>
@@ -155,9 +167,11 @@
   <url><loc>https://sanh2o.github.io/wander/india-tax-act-rewrite-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/indiageoharness/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/indian-cinema-format-compression/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/indian-rail-electrification-payback/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/indian-rail-halt-energy-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/indiancinemaarchive/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/indiarailsim/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/indiawatersim/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/indic-keystrokes-per-word/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/indic-llm-token-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/induction-vs-gas-global-crossover/</loc></url>
@@ -201,6 +215,7 @@
   <url><loc>https://sanh2o.github.io/wander/metro-escalator-ceiling/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/mexico-city-subsidence-pump-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/milk-village-to-pouch/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/model-score-edits/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/moneyatlas/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/monsoon-dam-siltation-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/monsoon-onset-recompute/</loc></url>
@@ -215,6 +230,8 @@
   <url><loc>https://sanh2o.github.io/wander/mumbairailsim/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/municipal-capex-utilisation/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/museum-storage-iceberg-ratio/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/nagaraatlas/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/naphtha-to-plastic/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/network-cascade-hub-vs-random/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/newspaper-per-speaker/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/nigeria-telecom-tower-diesel-to-solar/</loc></url>
@@ -235,6 +252,7 @@
   <url><loc>https://sanh2o.github.io/wander/placebo-atlas/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/placename-spelling-variants/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/polynesian-star-compass-latitude-error/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/powerlawatlas/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/psa-oxygen-plant-afterlife/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/pumped-hydro-vs-bess-india/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/pyramid-ramp-volume-paradox/</loc></url>
@@ -269,6 +287,7 @@
   <url><loc>https://sanh2o.github.io/wander/seismic-code-cost-vs-collapse/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/semiconductor-fab-water-recycling/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/setu/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/short-runway-india/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/shrinkflation-unit-price-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/simpsons-paradox-in-real-data/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/sleeper-ev-trucks-india/</loc></url>
@@ -293,6 +312,7 @@
   <url><loc>https://sanh2o.github.io/wander/tb-cascade-leak/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/tea-plucking-machine/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/terabharatframe/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/tiertwoblindspot/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/tokyo-shinjuku-door-dwell-limit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/transit-festival-decibel-dose-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/tribunal-vacancy-pendency-spiral/</loc></url>
