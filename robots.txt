@@ -13,7 +13,6 @@ Sitemap: https://sanh2o.github.io/sitemaps/ancient-roman-concrete-seawater-self-
 Sitemap: https://sanh2o.github.io/sitemaps/ans.xml
 Sitemap: https://sanh2o.github.io/sitemaps/ant-colony-highway-zero-jam-physics.xml
 Sitemap: https://sanh2o.github.io/sitemaps/antikythera-gear-tooth-prime-error.xml
-Sitemap: https://sanh2o.github.io/sitemaps/anvitcare.xml
 Sitemap: https://sanh2o.github.io/sitemaps/apron-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/asteroid-impact-crater-energy-ledger.xml
 Sitemap: https://sanh2o.github.io/sitemaps/atmospheric-river-vs-mississippi-flow.xml
