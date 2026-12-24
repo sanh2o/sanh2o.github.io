@@ -45,6 +45,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/farm-to-table-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/finance-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/food-miles-carbon-paradox.xml
 Sitemap: https://sanh2o.github.io/sitemaps/forecast-ledger.xml
+Sitemap: https://sanh2o.github.io/sitemaps/fsi-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/generic-drug-cost-floor.xml
 Sitemap: https://sanh2o.github.io/sitemaps/global-flood-bench.xml
 Sitemap: https://sanh2o.github.io/sitemaps/global-nitrate-unit-trap.xml
@@ -77,6 +78,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/iron-pillar-vs-modern-corrosion.xml
 Sitemap: https://sanh2o.github.io/sitemaps/itat-case-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/kar-kaaran.xml
 Sitemap: https://sanh2o.github.io/sitemaps/knowledge-atlas.xml
+Sitemap: https://sanh2o.github.io/sitemaps/koyna-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/language-ambiguity-clarity-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/last-mile-metro-feeder-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/magnetic-hill-ladakh-dem.xml
@@ -89,6 +91,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/model-score-edits.xml
 Sitemap: https://sanh2o.github.io/sitemaps/money-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/monsoon-dam-siltation-clock.xml
 Sitemap: https://sanh2o.github.io/sitemaps/monsoon-whiplash-buffer-audit.xml
+Sitemap: https://sanh2o.github.io/sitemaps/mumbai-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/mumbai-rail-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/mumbai-suburban-dwell-cliff.xml
 Sitemap: https://sanh2o.github.io/sitemaps/nagara-atlas.xml
