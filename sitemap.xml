@@ -1,18 +1,37 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap><loc>https://sanh2o.github.io/sitemaps/aarey-lifecycle-audit.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/airline-overbooking-volunteer-bumping-ev.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/airplane-boarding-back-to-front-worst.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/alberta-datacenter-grid-queue.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/all-you-can-eat-buffet-break-even-plate.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/amdahls-law-parallel-speedup-wall.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/ancient-acoustics-physics-india.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/ancient-roman-concrete-seawater-self-heal.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/ans.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/ant-colony-highway-zero-jam-physics.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/antikythera-gear-tooth-prime-error.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/anvitcare.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/apron-sim.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/asteroid-impact-crater-energy-ledger.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/atmospheric-river-vs-mississippi-flow.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/autonomous-taxi-deadhead-vmt-paradox.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/ayurveda-atlas.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/ayurvedic-alkaloid-dose-variance-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/balcony-solar-payback-global.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/bc-ferry-electrification-vs-bridge.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/bc-flood-map-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/bc-housing-targets-scorecard.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/berksons-paradox-hospital-selection-trap.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/bharata-bhasha-atlas.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/birthday-paradox-hash-collision-clock.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/blood-alcohol-widmark-clearance-clock.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/boiling-egg-yolk-fourier-heat-clock.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/border-crossing-backup.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/braess-paradox-new-road-slower-city.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/bullwhip-beer-game-variance-cascade.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/cable-car-gondola-vs-hill-bus-energy.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/caffeine-half-life-midnight-blood-math.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-age-healthcare-spending-wave.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-first-draft.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-grid-sim.xml</loc></sitemap>
@@ -22,43 +41,94 @@
   <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-rural-parcel-density-cliff.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/canada-shrinking-household-illusion.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/car-insurance-inflation.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/carbon-offset-permanence-wildfire-haircut.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/cardboard-corrugated-box-void-air-tax.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/cemetery-vs-cremation-urban-land-clock.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/chokepoint-atlas.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/cinema-24fps-vs-60fps-motion-blur-shutter.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/circadian-dosing-half-life-window.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/clinical-trial-outcome-switch-inflation.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/cloudburst-100mm-hour-drain-capacity-gap.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/coastal-sand-mining-beach-deficit-clock.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/coffee-cooling-milk-first-or-last.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/cold-chain-reefer-diesel-vs-spoilage.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/cold-storage-spoilage-india.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/commute-time-vs-rent-frontier.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/container-chassis-empty-repositioning.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/cool-roof-vs-ac-india.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/copper-wire-theft-grid-outage-multiplier.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/cricket-chirp-dolbear-thermometer-audit.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/cryogenic-liquid-hydrogen-boiloff-clock.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/curriculum-prerequisite-bottlenecks.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/dark-building-automation-myth.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/data-centre-waste-heat-district-match.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/datapraz.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/deep-archive-bit-rot-storage-half-life.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/desal-vs-tanker-vs-rwh-india.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/dishwasher-vs-handwash-thermo-audit.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/doggerland-dwaraka-postglacial-submergence.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/dollar-auction-escalation-entrapment.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/drought-interp-lab.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/drug-shortage-contagion-audit.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/drug-shortage-single-api-factory-risk.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/dry-dams-bc-hydro.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/dry-monsoon-india.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/earth-rotation-slowdown-tidal-day-clock.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/electoral-spoiler-condorcet-paradox-sim.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/elevator-door-close-button-placebo-math.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/ellora-kailasa-quarry-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/epistevid.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/escalator-stand-both-sides-throughput.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/esg-screen.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/espresso-vs-kettle-boil-overfill-tax.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/estate-inheritance-generation-dilution-math.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/ev-vs-ice-factory-bom-audit.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/ev-winter-cabin-heater-range-cliff.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/exapas.github.io.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/extended-warranty-expected-value-trap.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/facility-atlas.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/farm-to-table-atlas.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/fever-basal-metabolic-van-t-hoff-burn.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/finance-atlas.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/fire-code-stairwell-evacuation-bottleneck.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/flash-drought-soil-moisture-cliff.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/food-miles-carbon-paradox.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/forecast-ledger.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/free-returns-reverse-logistics-tax.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/fridge-door-open-enthalpy-myth.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/friendship-paradox-hub-oversampling.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/fsi-atlas.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/full-moon-er-admissions-myth-power.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/gdp-broken-window-disaster-distortion.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/generic-drug-cost-floor.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/glacial-lake-outburst-glof-wave-clock.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/glacier-albedo-soot-melt-multiplier.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/global-flood-bench.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/global-nitrate-unit-trap.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/global-stair-code-divergence.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/gold-jewelry-making-charge-spread-trap.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/gravity-brick-storage-vs-lithium-mass.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/gravity-train-through-earth-42min.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/green-steel-cbam-calculator.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/grid-atlas.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/grid-inertia-blackout-clock.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/gst-cascading-tax-on-tax-amplification.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/gym-membership-breakage-subsidy-math.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/hearing-age-khz-presbycusis-cliff.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/heat-pump-vs-gas-canada.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/helium-mri-boiloff-irreplaceable-clock.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/highway-speed-limit-lethality-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/hilberts-kitchen.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/hilberts-wardrobe.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/hindi-song-literal-physics-audit.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/honeycomb-hexagonal-wax-economy-math.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/hospital-er-bed-queue-physics.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/hospital-hand-hygiene-transmission-r0.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/hospital-sim.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/human-heat-radiator-room-wattage.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/humanoid-vs-specialized-roi.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/hydrofoil-corridors-india.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/hyperinflation-menu-reprint-shoeleather.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/india-bus-atlas.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/india-bus-srtu-vs-private.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/india-geo-harness.xml</loc></sitemap>
@@ -72,29 +142,51 @@
   <sitemap><loc>https://sanh2o.github.io/sitemaps/indian-rail-electrification-payback.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/indian-rail-halt-energy-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/indic-llm-token-tax.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/inspection-paradox-bus-wait-double-tax.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/iron-pillar-vs-modern-corrosion.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/itat-case-atlas.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/jet-lag-eastward-vs-westward-asymmetry.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/jury-voting-condorcet-competence-cliff.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/just-intonation-pythagorean-comma-drift.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/kar-kaaran.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/kelly-criterion-overbetting-ruin-cliff.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/kessler-syndrome-leo-collision-cascade.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/knowledge-atlas.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/koyna-atlas.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/language-ambiguity-clarity-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/last-mile-metro-feeder-india.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/laundry-spin-gforce-vs-dryer-kwh.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/leap-second-drift-atomic-vs-earth-spin.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/llm-synthetic-data-model-collapse-gen.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/lottery-expected-value-jackpot-paradox.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/lunar-eclipse-blood-moon-refraction-math.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/magnetic-hill-ladakh-dem.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/mahabus-routes.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/mantis-shrimp-cavitation-punch-physics.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/manufacturing-atlas.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/manufacturing-energy-atlas.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/margagrid.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/mattress-spring-foam-creep-decades.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/medical-ai-dataset-shift-auc-cliff.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/medicine-atlas.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/microgrid-island-battery-oversize-tax.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/microwave-cold-spot-standing-wave.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/model-score-edits.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/money-atlas.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/monopoly-markov-chain-jail-rent-roi.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/monsoon-dam-siltation-clock.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/monsoon-whiplash-buffer-audit.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/mosquito-vs-raindrop-inelastic-survival.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/mount-everest-maximum-mountain-height.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/moving-walkway-stride-vs-stand-gain.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/mumbai-atlas.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/mumbai-rail-sim.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/mumbai-suburban-dwell-cliff.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/nagara-atlas.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/naphtha-to-plastic.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/neon-gas-air-separation-fab-choke.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/northline.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/nuclear-cooling-river-heatwave-derate.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/one-road-out-bc.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/open-calc-energy-grid.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/open-calc-finance-ops.xml</loc></sitemap>
@@ -107,38 +199,100 @@
   <sitemap><loc>https://sanh2o.github.io/sitemaps/open-calc-time-heritage.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/open-calc-water-climate.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/Open-Data-Journey.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/open-problem-citation-sleeping-beauty.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/opendrug-supply-radar.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/ore-grade-rock-mountain-audit.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/organ-donor-opt-in-vs-opt-out-waitlist.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/orphan-drug-rd-amortization-cliff.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/panchang-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/panchang-festival-split-clock.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/parking-land-value-audit.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/parking-minimum-shadow-housing-cost.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/parrondo-paradox-two-losing-games-win.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/peer-review-inter-rater-coin-flip-kappa.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/permafrost-thaw-foundation-pilings-clock.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/pigeon-carrier-vs-fiber-bandwidth.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/placebo-atlas.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/placebo-color-capsule-injection-ladder.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/poker-vs-chess-skill-luck-horizon.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/popcorn-hull-pressure-vessel.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/pothole-wheel-impact-gforce-speed-law.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/price-of-anarchy-selfish-routing-4-3.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/public-toilet-gender-queue-asymmetry.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/pulse-oximeter-melanin-beer-lambert-bias.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/pumped-hydro-vs-bess-india.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/rail-level-crossing-delay-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/rain-gauge-blindspot-physics.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/regression-to-the-mean-trial-mirage.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/regulatory-certification-wall.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/remote-diesel-microgrids-canada.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/retro-engineering.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/ris-india/sitemap.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/river-meander-cut-off-land-dispute-math.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/robot-atlas.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/robot-warehouse-vs-human-kwh-per-pick.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/ropeway-corridors-india.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/roundabout-vs-traffic-light-conflict-pts.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/rural-er-closure-golden-hour.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/saltwater-intrusion-ghyben-herzberg-40x.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/samrat-yantra-audit.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/root.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/scale-invariance-metabolic-kleiber-34.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/scientific-retraction-lag-clock.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/scoville-capsaicin-dilution-burn-math.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/setu.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/shipping-hull-biofouling-barnacle-tax.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/short-runway-india.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/shower-curtain-bernoulli-vortex-pull.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/skyscraper-wind-sway-tuned-mass-damper.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/sleep-debt-microsleep-braking-distance.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/sleeper-ev-trucks-india.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/sock-dryer-missing-combinatorics.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/solar-epbt-sand-to-sun.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/solar-pump-water-paradox.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/space-elevator-taper-ratio-material-wall.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/spaced-repetition-forgetting-curve-half-life.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/spaghetti-snap-three-pieces-flexural.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/speech-information-rate-39-bits-ceiling.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/spider-silk-vs-steel-suspension-bridge.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/squirrel-terminal-velocity-survive-fall.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/stadium-beer-line-halftime-flush-surge.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/startup-vc-power-law-dilution-math.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/statute-cross-reference-broken-links.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/stepped-pyramid-vs-modern-excavator-days.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/stepwell-thermal-physics.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/submarine-hvdc-vs-hvac-breakeven-km.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/subscription-zombie-leak-compound-tax.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/subway-piston-effect-wind-energy-audit.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/sunscreen-spf-photon-transmission-myth.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/sunset-clause-zombie-law-half-life.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/surya-siddhanta-year-drift-millennia.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/suv-mass-lethality-physics.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/tariff-pass-through-consumer-vs-exporter.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/temple-gopuram-acoustic-whisper-gallery.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/terabharatframe.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/termite-mound-passive-ac-stack-effect.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/tier-two-blindspot.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/tin-solder-leadfree-chokepoint-audit.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/tipping-inflation-menu-price-illusion.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/toaster-toast-butter-side-down-spin.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/toddler-plate-waste-micronutrient-gap.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/toilet-flush-gravity-energy-ledger.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/tunnel-vs-ghat-india.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/two-wheeler-battery-swap-india.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/ultra-pure-quartz-spruce-pine-monopoly.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/urban-av-sim.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/urban-heat-island-night-asphalt-battery.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/urban-tree-transplant-survival-carbon.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/v-formation-geese-induced-drag-saving.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/vickrey-second-price-auction-truth-math.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/walking-vs-running-in-rain-wetness.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/wardrobe-pareto-cost-per-wear-cliff.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/warehouse-slotting-zipf-walk-distance.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/whale-song-sofar-ocean-waveguide-km.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/working-capital-cash-illusion.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/worldsim.xml</loc></sitemap>
   <sitemap><loc>https://sanh2o.github.io/sitemaps/wrong-bottleneck-staffing-paradox.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/yawning-and-cough-aerosol-ballistics.xml</loc></sitemap>
+  <sitemap><loc>https://sanh2o.github.io/sitemaps/zipf-heaps-law-vocabulary-ceiling.xml</loc></sitemap>
 </sitemapindex>
