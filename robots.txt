@@ -31,6 +31,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/boiling-egg-yolk-fourier-heat-clock.x
 Sitemap: https://sanh2o.github.io/sitemaps/border-crossing-backup.xml
 Sitemap: https://sanh2o.github.io/sitemaps/braess-paradox-new-road-slower-city.xml
 Sitemap: https://sanh2o.github.io/sitemaps/bullwhip-beer-game-variance-cascade.xml
+Sitemap: https://sanh2o.github.io/sitemaps/bullwhip-ledger.xml
 Sitemap: https://sanh2o.github.io/sitemaps/cable-car-gondola-vs-hill-bus-energy.xml
 Sitemap: https://sanh2o.github.io/sitemaps/caffeine-half-life-midnight-blood-math.xml
 Sitemap: https://sanh2o.github.io/sitemaps/canada-age-healthcare-spending-wave.xml
@@ -213,11 +214,13 @@ Sitemap: https://sanh2o.github.io/sitemaps/parrondo-paradox-two-losing-games-win
 Sitemap: https://sanh2o.github.io/sitemaps/peer-review-inter-rater-coin-flip-kappa.xml
 Sitemap: https://sanh2o.github.io/sitemaps/permafrost-thaw-foundation-pilings-clock.xml
 Sitemap: https://sanh2o.github.io/sitemaps/pigeon-carrier-vs-fiber-bandwidth.xml
+Sitemap: https://sanh2o.github.io/sitemaps/pillar-two-play.xml
 Sitemap: https://sanh2o.github.io/sitemaps/placebo-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/placebo-color-capsule-injection-ladder.xml
 Sitemap: https://sanh2o.github.io/sitemaps/poker-vs-chess-skill-luck-horizon.xml
 Sitemap: https://sanh2o.github.io/sitemaps/popcorn-hull-pressure-vessel.xml
 Sitemap: https://sanh2o.github.io/sitemaps/pothole-wheel-impact-gforce-speed-law.xml
+Sitemap: https://sanh2o.github.io/sitemaps/power-law-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/price-of-anarchy-selfish-routing-4-3.xml
 Sitemap: https://sanh2o.github.io/sitemaps/public-toilet-gender-queue-asymmetry.xml
 Sitemap: https://sanh2o.github.io/sitemaps/pulse-oximeter-melanin-beer-lambert-bias.xml
@@ -245,6 +248,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/setu.xml
 Sitemap: https://sanh2o.github.io/sitemaps/shipping-hull-biofouling-barnacle-tax.xml
 Sitemap: https://sanh2o.github.io/sitemaps/short-runway-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/shower-curtain-bernoulli-vortex-pull.xml
+Sitemap: https://sanh2o.github.io/sitemaps/signal-cap-play.xml
 Sitemap: https://sanh2o.github.io/sitemaps/skyscraper-wind-sway-tuned-mass-damper.xml
 Sitemap: https://sanh2o.github.io/sitemaps/sleep-debt-microsleep-braking-distance.xml
 Sitemap: https://sanh2o.github.io/sitemaps/sleeper-ev-trucks-india.xml
@@ -264,6 +268,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/stepped-pyramid-vs-modern-excavator-d
 Sitemap: https://sanh2o.github.io/sitemaps/stepwell-thermal-physics.xml
 Sitemap: https://sanh2o.github.io/sitemaps/submarine-hvdc-vs-hvac-breakeven-km.xml
 Sitemap: https://sanh2o.github.io/sitemaps/subscription-zombie-leak-compound-tax.xml
+Sitemap: https://sanh2o.github.io/sitemaps/subsurface-quarry.xml
 Sitemap: https://sanh2o.github.io/sitemaps/subway-piston-effect-wind-energy-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/sunscreen-spf-photon-transmission-myth.xml
 Sitemap: https://sanh2o.github.io/sitemaps/sunset-clause-zombie-law-half-life.xml
@@ -279,6 +284,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/tipping-inflation-menu-price-illusion
 Sitemap: https://sanh2o.github.io/sitemaps/toaster-toast-butter-side-down-spin.xml
 Sitemap: https://sanh2o.github.io/sitemaps/toddler-plate-waste-micronutrient-gap.xml
 Sitemap: https://sanh2o.github.io/sitemaps/toilet-flush-gravity-energy-ledger.xml
+Sitemap: https://sanh2o.github.io/sitemaps/trialwatch.xml
 Sitemap: https://sanh2o.github.io/sitemaps/tunnel-vs-ghat-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/two-wheeler-battery-swap-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/ultra-pure-quartz-spruce-pine-monopoly.xml
