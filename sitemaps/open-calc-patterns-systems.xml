@@ -13,6 +13,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/arithmetic-coding-sub-bit-symbol-pack/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/arithmetic-coding-sub-bit-symbol-pack/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/arithmetic-coding-sub-bit-symbol-pack/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/b-tree-vs-binary-tree-disk-io-depth-law/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/b-tree-vs-binary-tree-disk-io-depth-law/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/b-tree-vs-binary-tree-disk-io-depth-law/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/base-rate-fallacy-rare-disease-bayes/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/base-rate-fallacy-rare-disease-bayes/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/base-rate-fallacy-rare-disease-bayes/methods.html</loc></url>
@@ -52,12 +55,18 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/condorcet-jury-theorem-wisdom-of-crowds/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/condorcet-jury-theorem-wisdom-of-crowds/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/condorcet-jury-theorem-wisdom-of-crowds/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/consistent-hashing-virtual-nodes-balance/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/consistent-hashing-virtual-nodes-balance/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/consistent-hashing-virtual-nodes-balance/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/cosmic-ray-bit-flip-ram-ecc-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/cosmic-ray-bit-flip-ram-ecc-clock/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/cosmic-ray-bit-flip-ram-ecc-clock/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/coupon-collector-last-card-pain-curve/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/coupon-collector-last-card-pain-curve/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/coupon-collector-last-card-pain-curve/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/cuckoo-hashing-two-tables-load-threshold/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/cuckoo-hashing-two-tables-load-threshold/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/cuckoo-hashing-two-tables-load-threshold/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/datacenter-pue-cooling-overhead-watts-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/datacenter-pue-cooling-overhead-watts-tax/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/datacenter-pue-cooling-overhead-watts-tax/methods.html</loc></url>
@@ -79,6 +88,12 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/ergodicity-coin-flip-plus50-minus40-trap/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/ergodicity-coin-flip-plus50-minus40-trap/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/ergodicity-coin-flip-plus50-minus40-trap/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/euler-identity-taylor-series-convergence/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/euler-identity-taylor-series-convergence/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/euler-identity-taylor-series-convergence/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/exponential-backoff-full-jitter-retry/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/exponential-backoff-full-jitter-retry/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/exponential-backoff-full-jitter-retry/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/exponential-lily-pad-pond-half-full-day/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/exponential-lily-pad-pond-half-full-day/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/exponential-lily-pad-pond-half-full-day/methods.html</loc></url>
@@ -160,6 +175,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/kalman-filter-two-noisy-sensors-variance/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/kalman-filter-two-noisy-sensors-variance/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/kalman-filter-two-noisy-sensors-variance/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/kaplan-meier-censored-survival-estimator/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/kaplan-meier-censored-survival-estimator/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/kaplan-meier-censored-survival-estimator/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/kaprekar-6174-four-digit-routine-steps/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/kaprekar-6174-four-digit-routine-steps/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/kaprekar-6174-four-digit-routine-steps/methods.html</loc></url>
@@ -202,6 +220,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pagerank-damping-factor-teleport-converge/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pagerank-damping-factor-teleport-converge/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pagerank-damping-factor-teleport-converge/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pareto-lorenz-curve-gini-coefficient-law/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pareto-lorenz-curve-gini-coefficient-law/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pareto-lorenz-curve-gini-coefficient-law/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/password-entropy-diceware-vs-crack-gpu/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/password-entropy-diceware-vs-crack-gpu/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/password-entropy-diceware-vs-crack-gpu/methods.html</loc></url>
@@ -241,6 +262,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/sha256-mining-difficulty-hashrate-energy-j/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/sha256-mining-difficulty-hashrate-energy-j/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/sha256-mining-difficulty-hashrate-energy-j/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/shannon-fano-kraft-inequality-bit-budget/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/shannon-fano-kraft-inequality-bit-budget/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/shannon-fano-kraft-inequality-bit-budget/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/shannon-hartley-wifi-snr-capacity-wall/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/shannon-hartley-wifi-snr-capacity-wall/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/shannon-hartley-wifi-snr-capacity-wall/methods.html</loc></url>
@@ -259,6 +283,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/simpsons-paradox-in-real-data/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/simpsons-paradox-in-real-data/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/simpsons-paradox-in-real-data/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/skip-list-probabilistic-log-n-height-law/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/skip-list-probabilistic-log-n-height-law/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/skip-list-probabilistic-log-n-height-law/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/small-n-county-extremes-illusion/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/small-n-county-extremes-illusion/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/small-n-county-extremes-illusion/methods.html</loc></url>
@@ -286,6 +313,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/torricelli-trumpet-finite-fill-endless-paint/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/torricelli-trumpet-finite-fill-endless-paint/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/torricelli-trumpet-finite-fill-endless-paint/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/universal-scalability-law-gunther-retro/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/universal-scalability-law-gunther-retro/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/universal-scalability-law-gunther-retro/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/wafer-yield-murphy-defect-die-size-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/wafer-yield-murphy-defect-die-size-cliff/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/wafer-yield-murphy-defect-die-size-cliff/methods.html</loc></url>

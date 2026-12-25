@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sanh2o.github.io/open-calc-mobility/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/aircraft-takeoff-runway-density-altitude/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/aircraft-takeoff-runway-density-altitude/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/aircraft-takeoff-runway-density-altitude/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/airport-curb-dwell/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/airport-curb-dwell/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/airport-curb-dwell/methods.html</loc></url>
@@ -13,12 +16,24 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/autobahn-130-fuel-and-lives/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/autobahn-130-fuel-and-lives/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/autobahn-130-fuel-and-lives/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/autonomous-platoon-headway-highway-gain/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/autonomous-platoon-headway-highway-gain/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/autonomous-platoon-headway-highway-gain/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-aerodynamic-drag-upright-vs-aero/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-aerodynamic-drag-upright-vs-aero/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-aerodynamic-drag-upright-vs-aero/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/bike-lane-induced-width-throughput-ratio/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/bike-lane-induced-width-throughput-ratio/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/bike-lane-induced-width-throughput-ratio/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/breguet-range-equation-jet-fuel-fraction/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/breguet-range-equation-jet-fuel-fraction/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/breguet-range-equation-jet-fuel-fraction/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bus-bunching-headway-instability-sim/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bus-bunching-headway-instability-sim/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bus-bunching-headway-instability-sim/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/cable-stayed-vs-suspension-bridge-span/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/cable-stayed-vs-suspension-bridge-span/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/cable-stayed-vs-suspension-bridge-span/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/cargo-drone-vs-van-last-mile-energy-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/cargo-drone-vs-van-last-mile-energy-cliff/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/cargo-drone-vs-van-last-mile-energy-cliff/methods.html</loc></url>
@@ -43,6 +58,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/elevator-look-vs-fcfs-shaft-travel-ratio/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/elevator-look-vs-fcfs-shaft-travel-ratio/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/elevator-look-vs-fcfs-shaft-travel-ratio/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ev-aerodynamic-vs-rolling-crossover-kmh/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ev-aerodynamic-vs-rolling-crossover-kmh/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ev-aerodynamic-vs-rolling-crossover-kmh/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/ev-charger-utilisation-breakeven/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/ev-charger-utilisation-breakeven/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/ev-charger-utilisation-breakeven/methods.html</loc></url>
@@ -64,6 +82,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/green-wave-traffic-signal-offset-speed/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/green-wave-traffic-signal-offset-speed/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/green-wave-traffic-signal-offset-speed/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/greenshields-traffic-flow-capacity-cliff/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/greenshields-traffic-flow-capacity-cliff/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/greenshields-traffic-flow-capacity-cliff/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/heat-hours-cycling-ceiling/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/heat-hours-cycling-ceiling/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/heat-hours-cycling-ceiling/methods.html</loc></url>
@@ -121,9 +142,15 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/school-pickup-queue-spillback/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/school-pickup-queue-spillback/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/school-pickup-queue-spillback/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ship-bulbous-bow-froude-wave-drag-cut/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ship-bulbous-bow-froude-wave-drag-cut/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ship-bulbous-bow-froude-wave-drag-cut/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/sidewalk-width-platooning-capacity-math/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/sidewalk-width-platooning-capacity-math/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/sidewalk-width-platooning-capacity-math/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/signalized-intersection-webster-cycle-opt/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/signalized-intersection-webster-cycle-opt/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/signalized-intersection-webster-cycle-opt/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/speed-breaker-fuel-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/speed-breaker-fuel-tax/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/speed-breaker-fuel-tax/methods.html</loc></url>
@@ -136,6 +163,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/tokyo-shinjuku-door-dwell-limit/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/tokyo-shinjuku-door-dwell-limit/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/tokyo-shinjuku-door-dwell-limit/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/train-gradient-adhesion-steel-slope-wall/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/train-gradient-adhesion-steel-slope-wall/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/train-gradient-adhesion-steel-slope-wall/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/train-steel-wheel-rolling-resistance-edge/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/train-steel-wheel-rolling-resistance-edge/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/train-steel-wheel-rolling-resistance-edge/methods.html</loc></url>
