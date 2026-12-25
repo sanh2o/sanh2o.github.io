@@ -89,6 +89,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/ev-winter-cabin-heater-range-cliff.xm
 Sitemap: https://sanh2o.github.io/sitemaps/exapas.github.io.xml
 Sitemap: https://sanh2o.github.io/sitemaps/extended-warranty-expected-value-trap.xml
 Sitemap: https://sanh2o.github.io/sitemaps/facility-atlas.xml
+Sitemap: https://sanh2o.github.io/sitemaps/fare-wedge-play.xml
 Sitemap: https://sanh2o.github.io/sitemaps/farm-to-table-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/fever-basal-metabolic-van-t-hoff-burn.xml
 Sitemap: https://sanh2o.github.io/sitemaps/finance-atlas.xml
@@ -231,6 +232,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/regression-to-the-mean-trial-mirage.x
 Sitemap: https://sanh2o.github.io/sitemaps/regulatory-certification-wall.xml
 Sitemap: https://sanh2o.github.io/sitemaps/remote-diesel-microgrids-canada.xml
 Sitemap: https://sanh2o.github.io/sitemaps/retro-engineering.xml
+Sitemap: https://sanh2o.github.io/sitemaps/rickshaw-raja.xml
 Sitemap: https://sanh2o.github.io/ris-india/sitemap.xml
 Sitemap: https://sanh2o.github.io/sitemaps/river-meander-cut-off-land-dispute-math.xml
 Sitemap: https://sanh2o.github.io/sitemaps/robot-atlas.xml
@@ -276,8 +278,10 @@ Sitemap: https://sanh2o.github.io/sitemaps/surya-siddhanta-year-drift-millennia.
 Sitemap: https://sanh2o.github.io/sitemaps/suv-mass-lethality-physics.xml
 Sitemap: https://sanh2o.github.io/sitemaps/tariff-pass-through-consumer-vs-exporter.xml
 Sitemap: https://sanh2o.github.io/sitemaps/temple-gopuram-acoustic-whisper-gallery.xml
+Sitemap: https://sanh2o.github.io/sitemaps/ten-thousand-monsoons.xml
 Sitemap: https://sanh2o.github.io/sitemaps/terabharatframe.xml
 Sitemap: https://sanh2o.github.io/sitemaps/termite-mound-passive-ac-stack-effect.xml
+Sitemap: https://sanh2o.github.io/sitemaps/test-cricket-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/tier-two-blindspot.xml
 Sitemap: https://sanh2o.github.io/sitemaps/tin-solder-leadfree-chokepoint-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/tipping-inflation-menu-price-illusion.xml
@@ -294,6 +298,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/urban-tree-transplant-survival-carbon
 Sitemap: https://sanh2o.github.io/sitemaps/v-formation-geese-induced-drag-saving.xml
 Sitemap: https://sanh2o.github.io/sitemaps/vickrey-second-price-auction-truth-math.xml
 Sitemap: https://sanh2o.github.io/sitemaps/walking-vs-running-in-rain-wetness.xml
+Sitemap: https://sanh2o.github.io/sitemaps/ward-runner.xml
 Sitemap: https://sanh2o.github.io/sitemaps/wardrobe-pareto-cost-per-wear-cliff.xml
 Sitemap: https://sanh2o.github.io/sitemaps/warehouse-slotting-zipf-walk-distance.xml
 Sitemap: https://sanh2o.github.io/sitemaps/whale-song-sofar-ocean-waveguide-km.xml

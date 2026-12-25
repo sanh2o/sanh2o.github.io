@@ -13,6 +13,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/autobahn-130-fuel-and-lives/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/autobahn-130-fuel-and-lives/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/autobahn-130-fuel-and-lives/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-aerodynamic-drag-upright-vs-aero/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-aerodynamic-drag-upright-vs-aero/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-aerodynamic-drag-upright-vs-aero/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bus-bunching-headway-instability-sim/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bus-bunching-headway-instability-sim/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bus-bunching-headway-instability-sim/methods.html</loc></url>
@@ -49,6 +52,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/fastag-queue-physics/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/fastag-queue-physics/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/fastag-queue-physics/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ferry-turnaround-ramp-lanes-hourly-cars/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ferry-turnaround-ramp-lanes-hourly-cars/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ferry-turnaround-ramp-lanes-hourly-cars/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/flyover-refill-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/flyover-refill-clock/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/flyover-refill-clock/methods.html</loc></url>
@@ -61,9 +67,15 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/heat-hours-cycling-ceiling/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/heat-hours-cycling-ceiling/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/heat-hours-cycling-ceiling/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/helicopter-hover-disk-loading-power-wall/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/helicopter-hover-disk-loading-power-wall/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/helicopter-hover-disk-loading-power-wall/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/high-speed-rail-vs-flight-door-to-door-km/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/high-speed-rail-vs-flight-door-to-door-km/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/high-speed-rail-vs-flight-door-to-door-km/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/highway-curve-superelevation-banking-angle/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/highway-curve-superelevation-banking-angle/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/highway-curve-superelevation-banking-angle/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/highway-stopping-distance-speed-squared/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/highway-stopping-distance-speed-squared/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/highway-stopping-distance-speed-squared/methods.html</loc></url>
@@ -79,12 +91,18 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/metro-escalator-ceiling/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/metro-escalator-ceiling/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/metro-escalator-ceiling/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/metro-station-spacing-access-vs-speed-opt/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/metro-station-spacing-access-vs-speed-opt/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/metro-station-spacing-access-vs-speed-opt/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/panama-canal-drought-detour-math/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/panama-canal-drought-detour-math/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/panama-canal-drought-detour-math/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/parking-lot-angle-45-vs-90-capacity-math/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/parking-lot-angle-45-vs-90-capacity-math/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/parking-lot-angle-45-vs-90-capacity-math/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/pedestrian-crosswalk-signal-cycle-wait-trap/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/pedestrian-crosswalk-signal-cycle-wait-trap/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/pedestrian-crosswalk-signal-cycle-wait-trap/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/pedestrian-crowd-crush-density-wall/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/pedestrian-crowd-crush-density-wall/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/pedestrian-crowd-crush-density-wall/methods.html</loc></url>
@@ -94,6 +112,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/public-restroom-queue-gender-parity-math/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/public-restroom-queue-gender-parity-math/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/public-restroom-queue-gender-parity-math/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/runway-wake-vortex-heavy-plane-headway/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/runway-wake-vortex-heavy-plane-headway/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/runway-wake-vortex-heavy-plane-headway/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/sao-paulo-heli-vs-ring-road/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/sao-paulo-heli-vs-ring-road/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/sao-paulo-heli-vs-ring-road/methods.html</loc></url>
@@ -109,15 +130,24 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/street-grid-manhattan-vs-euclidean-ratio/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/street-grid-manhattan-vs-euclidean-ratio/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/street-grid-manhattan-vs-euclidean-ratio/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/tire-rolling-resistance-pressure-mpg-curve/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/tire-rolling-resistance-pressure-mpg-curve/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/tire-rolling-resistance-pressure-mpg-curve/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/tokyo-shinjuku-door-dwell-limit/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/tokyo-shinjuku-door-dwell-limit/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/tokyo-shinjuku-door-dwell-limit/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/train-steel-wheel-rolling-resistance-edge/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/train-steel-wheel-rolling-resistance-edge/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/train-steel-wheel-rolling-resistance-edge/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/tram-vs-bus-boarding-all-door-dwell-math/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/tram-vs-bus-boarding-all-door-dwell-math/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/tram-vs-bus-boarding-all-door-dwell-math/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/trilingual-sign-legibility/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/trilingual-sign-legibility/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/trilingual-sign-legibility/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-delivery-cargo-bike-vs-van-stop-math/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-delivery-cargo-bike-vs-van-stop-math/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-delivery-cargo-bike-vs-van-stop-math/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-heat-island-albedo-roof-delta/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-heat-island-albedo-roof-delta/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-heat-island-albedo-roof-delta/methods.html</loc></url>
