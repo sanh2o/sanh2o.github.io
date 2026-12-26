@@ -7,9 +7,15 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/all-pay-auction-lobbying-rent-dissipation/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/all-pay-auction-lobbying-rent-dissipation/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/all-pay-auction-lobbying-rent-dissipation/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/amm-constant-product-xyk-impermanent-loss/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/amm-constant-product-xyk-impermanent-loss/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/amm-constant-product-xyk-impermanent-loss/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/amortizing-loan-biweekly-extra-payment-cut/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/amortizing-loan-biweekly-extra-payment-cut/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/amortizing-loan-biweekly-extra-payment-cut/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/amortizing-mortgage-front-loaded-interest/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/amortizing-mortgage-front-loaded-interest/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/amortizing-mortgage-front-loaded-interest/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/argentina-inflation-note-half-life/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/argentina-inflation-note-half-life/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/argentina-inflation-note-half-life/methods.html</loc></url>
@@ -37,6 +43,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/cash-after-demonetisation/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/cash-after-demonetisation/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/cash-after-demonetisation/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/cash-conversion-cycle-negative-working-cap/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/cash-conversion-cycle-negative-working-cap/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/cash-conversion-cycle-negative-working-cap/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/cohort-net-dollar-retention-compound-fly/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/cohort-net-dollar-retention-compound-fly/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/cohort-net-dollar-retention-compound-fly/methods.html</loc></url>
@@ -46,6 +55,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/compound-interest-start-age-25-vs-35-gap/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/compound-interest-start-age-25-vs-35-gap/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/compound-interest-start-age-25-vs-35-gap/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/convertible-bond-parity-delta-floor-upside/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/convertible-bond-parity-delta-floor-upside/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/convertible-bond-parity-delta-floor-upside/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/covered-interest-parity-fx-forward-math/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/covered-interest-parity-fx-forward-math/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/covered-interest-parity-fx-forward-math/methods.html</loc></url>
@@ -148,6 +160,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/prisoners-dilemma-tit-for-tat-discount-delta/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/prisoners-dilemma-tit-for-tat-discount-delta/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/prisoners-dilemma-tit-for-tat-discount-delta/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/purchasing-power-parity-big-mac-balassa-gap/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/purchasing-power-parity-big-mac-balassa-gap/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/purchasing-power-parity-big-mac-balassa-gap/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/real-vs-nominal-fisher-equation-yield-bite/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/real-vs-nominal-fisher-equation-yield-bite/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/real-vs-nominal-fisher-equation-yield-bite/methods.html</loc></url>
@@ -172,6 +187,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/sequence-of-returns-retirement-crash-order/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/sequence-of-returns-retirement-crash-order/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/sequence-of-returns-retirement-crash-order/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/sharpe-ratio-minimum-track-record-years-sig/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/sharpe-ratio-minimum-track-record-years-sig/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/sharpe-ratio-minimum-track-record-years-sig/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/sharpe-ratio-years-needed-to-prove-skill/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/sharpe-ratio-years-needed-to-prove-skill/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/sharpe-ratio-years-needed-to-prove-skill/methods.html</loc></url>
@@ -190,12 +208,24 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/tragedy-of-commons-overgrazing-nash-drop/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/tragedy-of-commons-overgrazing-nash-drop/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/tragedy-of-commons-overgrazing-nash-drop/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/trinity-safe-withdrawal-rate-sequence-risk/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/trinity-safe-withdrawal-rate-sequence-risk/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/trinity-safe-withdrawal-rate-sequence-risk/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/two-sided-marketplace-liquidity-match-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/two-sided-marketplace-liquidity-match-cliff/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/two-sided-marketplace-liquidity-match-cliff/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/upi-who-pays/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/upi-who-pays/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/upi-who-pays/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/var-vs-expected-shortfall-fat-tail-blindspot/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/var-vs-expected-shortfall-fat-tail-blindspot/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/var-vs-expected-shortfall-fat-tail-blindspot/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/volatility-drag-geometric-vs-arithmetic-cagr/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/volatility-drag-geometric-vs-arithmetic-cagr/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/volatility-drag-geometric-vs-arithmetic-cagr/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/wacc-debt-tax-shield-leverage-sweet-spot/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/wacc-debt-tax-shield-leverage-sweet-spot/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/wacc-debt-tax-shield-leverage-sweet-spot/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/winner-curse-common-value-bid-shading/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/winner-curse-common-value-bid-shading/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/winner-curse-common-value-bid-shading/methods.html</loc></url>

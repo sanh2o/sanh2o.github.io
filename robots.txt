@@ -209,6 +209,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/organ-donor-opt-in-vs-opt-out-waitlis
 Sitemap: https://sanh2o.github.io/sitemaps/orphan-drug-rd-amortization-cliff.xml
 Sitemap: https://sanh2o.github.io/sitemaps/panchang-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/panchang-festival-split-clock.xml
+Sitemap: https://sanh2o.github.io/sitemaps/paper-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/parking-land-value-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/parking-minimum-shadow-housing-cost.xml
 Sitemap: https://sanh2o.github.io/sitemaps/parrondo-paradox-two-losing-games-win.xml
