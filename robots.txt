@@ -132,9 +132,11 @@ Sitemap: https://sanh2o.github.io/sitemaps/human-heat-radiator-room-wattage.xml
 Sitemap: https://sanh2o.github.io/sitemaps/humanoid-vs-specialized-roi.xml
 Sitemap: https://sanh2o.github.io/sitemaps/hydrofoil-corridors-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/hyperinflation-menu-reprint-shoeleather.xml
+Sitemap: https://sanh2o.github.io/sitemaps/india-agri-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-bus-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-bus-srtu-vs-private.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-geo-harness.xml
+Sitemap: https://sanh2o.github.io/sitemaps/india-litho-soil.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-monsoon-water.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-rail-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-solar-noon-timezone-audit.xml
