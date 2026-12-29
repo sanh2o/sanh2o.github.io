@@ -64,6 +64,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/cosmic-ray-bit-flip-ram-ecc-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/cosmic-ray-bit-flip-ram-ecc-clock/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/cosmic-ray-bit-flip-ram-ecc-clock/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/count-min-sketch-hash-width-overcount-bound/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/count-min-sketch-hash-width-overcount-bound/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/count-min-sketch-hash-width-overcount-bound/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/coupon-collector-last-card-pain-curve/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/coupon-collector-last-card-pain-curve/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/coupon-collector-last-card-pain-curve/methods.html</loc></url>
@@ -97,6 +100,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/euler-identity-taylor-series-convergence/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/euler-identity-taylor-series-convergence/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/euler-identity-taylor-series-convergence/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/euler-totient-rsa-keyspace-coprime-density/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/euler-totient-rsa-keyspace-coprime-density/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/euler-totient-rsa-keyspace-coprime-density/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/exponential-backoff-full-jitter-retry/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/exponential-backoff-full-jitter-retry/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/exponential-backoff-full-jitter-retry/methods.html</loc></url>
@@ -232,6 +238,12 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/merkle-tree-log2-tamper-proof-audit-size/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/merkle-tree-log2-tamper-proof-audit-size/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/merkle-tree-log2-tamper-proof-audit-size/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/metcalfe-vs-odlyzko-briscoe-network-value/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/metcalfe-vs-odlyzko-briscoe-network-value/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/metcalfe-vs-odlyzko-briscoe-network-value/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/miller-rabin-primality-4-to-the-k-error-drop/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/miller-rabin-primality-4-to-the-k-error-drop/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/miller-rabin-primality-4-to-the-k-error-drop/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/monte-carlo-pi-sqrt-n-error-convergence/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/monte-carlo-pi-sqrt-n-error-convergence/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/monte-carlo-pi-sqrt-n-error-convergence/methods.html</loc></url>
@@ -250,6 +262,12 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/password-entropy-diceware-vs-crack-gpu/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/password-entropy-diceware-vs-crack-gpu/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/password-entropy-diceware-vs-crack-gpu/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/paxos-quorum-grid-read-write-r-plus-w/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/paxos-quorum-grid-read-write-r-plus-w/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/paxos-quorum-grid-read-write-r-plus-w/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pbft-byzantine-quorum-3f-plus-1-threshold/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pbft-byzantine-quorum-3f-plus-1-threshold/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pbft-byzantine-quorum-3f-plus-1-threshold/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/penney-game-non-transitive-coin-patterns/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/penney-game-non-transitive-coin-patterns/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/penney-game-non-transitive-coin-patterns/methods.html</loc></url>
@@ -280,6 +298,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/reed-solomon-erasure-coding-vs-3x-replica/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/reed-solomon-erasure-coding-vs-3x-replica/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/reed-solomon-erasure-coding-vs-3x-replica/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/reservoir-sampling-stream-uniform-1-over-n/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/reservoir-sampling-stream-uniform-1-over-n/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/reservoir-sampling-stream-uniform-1-over-n/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/roofline-model-memory-bound-vs-compute-ai/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/roofline-model-memory-bound-vs-compute-ai/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/roofline-model-memory-bound-vs-compute-ai/methods.html</loc></url>
@@ -331,6 +352,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/st-petersburg-paradox-utility-cap-math/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/st-petersburg-paradox-utility-cap-math/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/st-petersburg-paradox-utility-cap-math/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/stirling-factorial-approximation-error-law/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/stirling-factorial-approximation-error-law/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/stirling-factorial-approximation-error-law/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/string-around-earth-plus-1m-gap-paradox/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/string-around-earth-plus-1m-gap-paradox/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/string-around-earth-plus-1m-gap-paradox/methods.html</loc></url>
@@ -340,6 +364,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/tcp-bandwidth-delay-product-pipe-wall/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/tcp-bandwidth-delay-product-pipe-wall/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/tcp-bandwidth-delay-product-pipe-wall/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/token-bucket-rate-limiter-burst-drain-math/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/token-bucket-rate-limiter-burst-drain-math/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/token-bucket-rate-limiter-burst-drain-math/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/torricelli-trumpet-finite-fill-endless-paint/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/torricelli-trumpet-finite-fill-endless-paint/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/torricelli-trumpet-finite-fill-endless-paint/methods.html</loc></url>
@@ -352,6 +379,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/wrights-law-solar-battery-nuclear/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/wrights-law-solar-battery-nuclear/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/wrights-law-solar-battery-nuclear/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/zeller-congruence-day-of-week-modular-math/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/zeller-congruence-day-of-week-modular-math/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/zeller-congruence-day-of-week-modular-math/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/zipf-city-size-primacy-index/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/zipf-city-size-primacy-index/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/zipf-city-size-primacy-index/methods.html</loc></url>

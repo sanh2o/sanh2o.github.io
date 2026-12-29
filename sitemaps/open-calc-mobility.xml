@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sanh2o.github.io/open-calc-mobility/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ackermann-steering-turning-radius-wheelbase/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ackermann-steering-turning-radius-wheelbase/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ackermann-steering-turning-radius-wheelbase/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/aircraft-glide-ratio-engine-out-radius-km/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/aircraft-glide-ratio-engine-out-radius-km/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/aircraft-glide-ratio-engine-out-radius-km/methods.html</loc></url>
@@ -13,6 +16,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/airport-immigration-queue-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/airport-immigration-queue-cliff/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/airport-immigration-queue-cliff/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/airship-buoyancy-helium-vs-hydrogen-lift-m3/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/airship-buoyancy-helium-vs-hydrogen-lift-m3/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/airship-buoyancy-helium-vs-hydrogen-lift-m3/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/auto-fare-real-terms/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/auto-fare-real-terms/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/auto-fare-real-terms/methods.html</loc></url>
@@ -25,6 +31,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-aerodynamic-drag-upright-vs-aero/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-aerodynamic-drag-upright-vs-aero/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-aerodynamic-drag-upright-vs-aero/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-chain-gear-inches-cadence-speed-law/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-chain-gear-inches-cadence-speed-law/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-chain-gear-inches-cadence-speed-law/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-rolling-vs-aero-watts-climbing-wall/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-rolling-vs-aero-watts-climbing-wall/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-rolling-vs-aero-watts-climbing-wall/methods.html</loc></url>
@@ -37,6 +46,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bus-bunching-headway-instability-sim/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bus-bunching-headway-instability-sim/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bus-bunching-headway-instability-sim/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/bus-rapid-transit-passing-lane-saturation/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/bus-rapid-transit-passing-lane-saturation/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/bus-rapid-transit-passing-lane-saturation/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/cable-stayed-vs-suspension-bridge-span/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/cable-stayed-vs-suspension-bridge-span/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/cable-stayed-vs-suspension-bridge-span/methods.html</loc></url>
@@ -112,6 +124,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/highway-stopping-distance-speed-squared/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/highway-stopping-distance-speed-squared/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/highway-stopping-distance-speed-squared/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/highway-weaving-lane-change-turbulence-cap/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/highway-weaving-lane-change-turbulence-cap/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/highway-weaving-lane-change-turbulence-cap/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/jet-stream-eastbound-vs-westbound-time-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/jet-stream-eastbound-vs-westbound-time-tax/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/jet-stream-eastbound-vs-westbound-time-tax/methods.html</loc></url>
@@ -142,12 +157,18 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/pedestrian-crowd-crush-density-wall/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/pedestrian-crowd-crush-density-wall/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/pedestrian-crowd-crush-density-wall/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/pedestrian-fruin-level-of-service-crush-cap/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/pedestrian-fruin-level-of-service-crush-cap/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/pedestrian-fruin-level-of-service-crush-cap/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/phantom-traffic-jam-wave-speed-math/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/phantom-traffic-jam-wave-speed-math/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/phantom-traffic-jam-wave-speed-math/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/public-restroom-queue-gender-parity-math/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/public-restroom-queue-gender-parity-math/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/public-restroom-queue-gender-parity-math/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/rail-wheel-flange-conicity-hunting-speed/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/rail-wheel-flange-conicity-hunting-speed/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/rail-wheel-flange-conicity-hunting-speed/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/railway-cant-superelevation-curve-speed-law/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/railway-cant-superelevation-curve-speed-law/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/railway-cant-superelevation-curve-speed-law/methods.html</loc></url>
@@ -184,6 +205,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/street-grid-manhattan-vs-euclidean-ratio/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/street-grid-manhattan-vs-euclidean-ratio/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/street-grid-manhattan-vs-euclidean-ratio/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/subsonic-turbofan-bypass-propulsive-eff/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/subsonic-turbofan-bypass-propulsive-eff/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/subsonic-turbofan-bypass-propulsive-eff/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/tire-hydroplaning-horne-pressure-speed-wall/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/tire-hydroplaning-horne-pressure-speed-wall/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/tire-hydroplaning-horne-pressure-speed-wall/methods.html</loc></url>
@@ -205,12 +229,18 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/trilingual-sign-legibility/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/trilingual-sign-legibility/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/trilingual-sign-legibility/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/truck-rollover-static-stability-factor-ssf/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/truck-rollover-static-stability-factor-ssf/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/truck-rollover-static-stability-factor-ssf/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-delivery-cargo-bike-vs-van-stop-math/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-delivery-cargo-bike-vs-van-stop-math/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-delivery-cargo-bike-vs-van-stop-math/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-heat-island-albedo-roof-delta/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-heat-island-albedo-roof-delta/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-heat-island-albedo-roof-delta/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-intersection-yellow-light-dilemma-zone/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-intersection-yellow-light-dilemma-zone/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-intersection-yellow-light-dilemma-zone/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/water-tower-hydrostatic-head-psi-math/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/water-tower-hydrostatic-head-psi-math/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/water-tower-hydrostatic-head-psi-math/methods.html</loc></url>
