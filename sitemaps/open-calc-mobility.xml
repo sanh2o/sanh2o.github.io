@@ -4,6 +4,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/ackermann-steering-turning-radius-wheelbase/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/ackermann-steering-turning-radius-wheelbase/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/ackermann-steering-turning-radius-wheelbase/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/aircraft-bank-angle-load-factor-stall-cliff/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/aircraft-bank-angle-load-factor-stall-cliff/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/aircraft-bank-angle-load-factor-stall-cliff/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/aircraft-glide-ratio-engine-out-radius-km/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/aircraft-glide-ratio-engine-out-radius-km/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/aircraft-glide-ratio-engine-out-radius-km/methods.html</loc></url>
@@ -37,6 +40,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-rolling-vs-aero-watts-climbing-wall/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-rolling-vs-aero-watts-climbing-wall/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-rolling-vs-aero-watts-climbing-wall/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-trail-caster-gyroscopic-stability/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-trail-caster-gyroscopic-stability/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/bicycle-trail-caster-gyroscopic-stability/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bike-lane-induced-width-throughput-ratio/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bike-lane-induced-width-throughput-ratio/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bike-lane-induced-width-throughput-ratio/methods.html</loc></url>
@@ -55,6 +61,12 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/cargo-drone-vs-van-last-mile-energy-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/cargo-drone-vs-van-last-mile-energy-cliff/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/cargo-drone-vs-van-last-mile-energy-cliff/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/cbtc-moving-block-vs-fixed-block-rail-headway/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/cbtc-moving-block-vs-fixed-block-rail-headway/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/cbtc-moving-block-vs-fixed-block-rail-headway/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/container-crane-tandem-lift-berth-dwell/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/container-crane-tandem-lift-berth-dwell/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/container-crane-tandem-lift-berth-dwell/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/container-ship-slow-steaming-cube/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/container-ship-slow-steaming-cube/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/container-ship-slow-steaming-cube/methods.html</loc></url>
@@ -103,6 +115,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/freight-rail-vs-diesel-truck-ton-km-energy/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/freight-rail-vs-diesel-truck-ton-km-energy/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/freight-rail-vs-diesel-truck-ton-km-energy/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/freight-truck-axle-load-fourth-power-pavement/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/freight-truck-axle-load-fourth-power-pavement/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/freight-truck-axle-load-fourth-power-pavement/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/green-wave-traffic-signal-offset-speed/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/green-wave-traffic-signal-offset-speed/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/green-wave-traffic-signal-offset-speed/methods.html</loc></url>
@@ -115,6 +130,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/helicopter-hover-disk-loading-power-wall/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/helicopter-hover-disk-loading-power-wall/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/helicopter-hover-disk-loading-power-wall/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/helicopter-vortex-ring-state-descent-cliff/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/helicopter-vortex-ring-state-descent-cliff/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/helicopter-vortex-ring-state-descent-cliff/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/high-speed-rail-vs-flight-door-to-door-km/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/high-speed-rail-vs-flight-door-to-door-km/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/high-speed-rail-vs-flight-door-to-door-km/methods.html</loc></url>
@@ -136,6 +154,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/loading-bay-double-park-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/loading-bay-double-park-tax/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/loading-bay-double-park-tax/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/maglev-eddy-current-drag-peak-speed/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/maglev-eddy-current-drag-peak-speed/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/maglev-eddy-current-drag-peak-speed/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/metro-escalator-ceiling/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/metro-escalator-ceiling/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/metro-escalator-ceiling/methods.html</loc></url>
@@ -175,6 +196,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/regenerative-braking-kinetic-recovery-limit/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/regenerative-braking-kinetic-recovery-limit/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/regenerative-braking-kinetic-recovery-limit/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/roundabout-gap-acceptance-capacity-siegloch/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/roundabout-gap-acceptance-capacity-siegloch/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/roundabout-gap-acceptance-capacity-siegloch/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/roundabout-vs-signal-conflict-points-safety/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/roundabout-vs-signal-conflict-points-safety/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/roundabout-vs-signal-conflict-points-safety/methods.html</loc></url>
@@ -193,6 +217,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/ship-hull-speed-waterline-froude-knot-wall/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/ship-hull-speed-waterline-froude-knot-wall/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/ship-hull-speed-waterline-froude-knot-wall/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ship-squat-shallow-canal-barrass-grounding/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ship-squat-shallow-canal-barrass-grounding/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ship-squat-shallow-canal-barrass-grounding/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/sidewalk-width-platooning-capacity-math/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/sidewalk-width-platooning-capacity-math/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/sidewalk-width-platooning-capacity-math/methods.html</loc></url>
@@ -232,6 +259,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/truck-rollover-static-stability-factor-ssf/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/truck-rollover-static-stability-factor-ssf/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/truck-rollover-static-stability-factor-ssf/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/tunnel-ventilation-piston-vs-jet-fan-power/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/tunnel-ventilation-piston-vs-jet-fan-power/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/tunnel-ventilation-piston-vs-jet-fan-power/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-delivery-cargo-bike-vs-van-stop-math/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-delivery-cargo-bike-vs-van-stop-math/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-delivery-cargo-bike-vs-van-stop-math/methods.html</loc></url>
