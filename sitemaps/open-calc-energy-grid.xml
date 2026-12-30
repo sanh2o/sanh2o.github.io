@@ -4,9 +4,15 @@
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/ac-24c-default-saving/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/ac-24c-default-saving/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/ac-24c-default-saving/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/ac-skin-effect-copper-depth-frequency-ohms/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/ac-skin-effect-copper-depth-frequency-ohms/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/ac-skin-effect-copper-depth-frequency-ohms/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/atc-loss-per-household/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/atc-loss-per-household/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/atc-loss-per-household/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/battery-arrhenius-self-discharge-shelf-life/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/battery-arrhenius-self-discharge-shelf-life/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/battery-arrhenius-self-discharge-shelf-life/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/battery-c-rate-roundtrip-efficiency-drop/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/battery-c-rate-roundtrip-efficiency-drop/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/battery-c-rate-roundtrip-efficiency-drop/methods.html</loc></url>
@@ -19,6 +25,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/building-rvalue-insulation-diminishing-return/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/building-rvalue-insulation-diminishing-return/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/building-rvalue-insulation-diminishing-return/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/butler-volmer-electrode-exchange-current-loss/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/butler-volmer-electrode-exchange-current-loss/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/butler-volmer-electrode-exchange-current-loss/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/cable-ampacity-voltage-drop-i2r-sizing/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/cable-ampacity-voltage-drop-i2r-sizing/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/cable-ampacity-voltage-drop-i2r-sizing/methods.html</loc></url>
@@ -52,6 +61,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/coal-train-dependency/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/coal-train-dependency/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/coal-train-dependency/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/combined-heat-power-chp-fuel-utilization-pct/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/combined-heat-power-chp-fuel-utilization-pct/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/combined-heat-power-chp-fuel-utilization-pct/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/compressed-air-caes-adiabatic-isothermal-eff/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/compressed-air-caes-adiabatic-isothermal-eff/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/compressed-air-caes-adiabatic-isothermal-eff/methods.html</loc></url>
@@ -64,6 +76,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/datacentre-water-india/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/datacentre-water-india/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/datacentre-water-india/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/dc-microgrid-12v-vs-48v-copper-mass-ratio/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/dc-microgrid-12v-vs-48v-copper-mass-ratio/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/dc-microgrid-12v-vs-48v-copper-mass-ratio/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/diesel-genset-shadow-grid/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/diesel-genset-shadow-grid/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/diesel-genset-shadow-grid/methods.html</loc></url>
@@ -103,6 +118,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/geothermal-doublet-thermal-breakthrough-yr/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/geothermal-doublet-thermal-breakthrough-yr/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/geothermal-doublet-thermal-breakthrough-yr/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/geothermal-organic-rankine-brine-carnot-cap/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/geothermal-organic-rankine-brine-carnot-cap/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/geothermal-organic-rankine-brine-carnot-cap/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/green-ammonia-vs-lh2-shipping-density/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/green-ammonia-vs-lh2-shipping-density/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/green-ammonia-vs-lh2-shipping-density/methods.html</loc></url>
@@ -169,6 +187,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/lpg-vs-induction-meal/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/lpg-vs-induction-meal/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/lpg-vs-induction-meal/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/microgrid-n-minus-1-spinning-reserve-mw/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/microgrid-n-minus-1-spinning-reserve-mw/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/microgrid-n-minus-1-spinning-reserve-mw/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/mpemba-hot-water-freezes-faster-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/mpemba-hot-water-freezes-faster-audit/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/mpemba-hot-water-freezes-faster-audit/methods.html</loc></url>
@@ -181,6 +202,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/nuclear-decay-heat-way-wigner-shutdown/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/nuclear-decay-heat-way-wigner-shutdown/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/nuclear-decay-heat-way-wigner-shutdown/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/nuclear-samarium-149-stable-poison-reactivity/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/nuclear-samarium-149-stable-poison-reactivity/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/nuclear-samarium-149-stable-poison-reactivity/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/nuclear-uranium-enrichment-swu-tail-assay/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/nuclear-uranium-enrichment-swu-tail-assay/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/nuclear-uranium-enrichment-swu-tail-assay/methods.html</loc></url>
@@ -274,6 +298,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/thermoelectric-peltier-zt-figure-of-merit/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/thermoelectric-peltier-zt-figure-of-merit/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/thermoelectric-peltier-zt-figure-of-merit/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/thermosiphon-solar-water-buoyancy-head-flow/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/thermosiphon-solar-water-buoyancy-head-flow/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/thermosiphon-solar-water-buoyancy-head-flow/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/thin-film-soap-bubble-interference-colors-nm/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/thin-film-soap-bubble-interference-colors-nm/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/thin-film-soap-bubble-interference-colors-nm/methods.html</loc></url>
@@ -295,6 +322,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/wind-chill-convective-skin-loss-math/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/wind-chill-convective-skin-loss-math/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/wind-chill-convective-skin-loss-math/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/wind-shear-hellmann-hub-height-yield-gain/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/wind-shear-hellmann-hub-height-yield-gain/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/wind-shear-hellmann-hub-height-yield-gain/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/wind-turbine-betz-limit-59-percent-wall/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/wind-turbine-betz-limit-59-percent-wall/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/wind-turbine-betz-limit-59-percent-wall/methods.html</loc></url>

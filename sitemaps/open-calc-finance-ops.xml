@@ -82,6 +82,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/covered-interest-parity-fx-forward-math/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/covered-interest-parity-fx-forward-math/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/covered-interest-parity-fx-forward-math/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/cramer-lundberg-insurer-ruin-safety-loading/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/cramer-lundberg-insurer-ruin-safety-loading/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/cramer-lundberg-insurer-ruin-safety-loading/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/credit-card-minimum-payment-debt-trap/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/credit-card-minimum-payment-debt-trap/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/credit-card-minimum-payment-debt-trap/methods.html</loc></url>
@@ -142,6 +145,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/giffen-good-budget-constraint-paradox/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/giffen-good-budget-constraint-paradox/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/giffen-good-budget-constraint-paradox/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/gini-lorenz-curve-quintile-transfer-index/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/gini-lorenz-curve-quintile-transfer-index/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/gini-lorenz-curve-quintile-transfer-index/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/gordon-growth-terminal-value-sensitivity/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/gordon-growth-terminal-value-sensitivity/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/gordon-growth-terminal-value-sensitivity/methods.html</loc></url>
@@ -160,9 +166,15 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/invoice-net-60-working-capital-cash-trap/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/invoice-net-60-working-capital-cash-trap/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/invoice-net-60-working-capital-cash-trap/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/kanban-conwip-toyota-card-formula-buffer/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/kanban-conwip-toyota-card-formula-buffer/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/kanban-conwip-toyota-card-formula-buffer/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/kenya-mpesa-vs-upi-pix-cost/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/kenya-mpesa-vs-upi-pix-cost/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/kenya-mpesa-vs-upi-pix-cost/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/kyle-lambda-order-flow-illiquidity-impact/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/kyle-lambda-order-flow-illiquidity-impact/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/kyle-lambda-order-flow-illiquidity-impact/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/lease-vs-buy-pv-depreciation-tax-shield/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/lease-vs-buy-pv-depreciation-tax-shield/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/lease-vs-buy-pv-depreciation-tax-shield/methods.html</loc></url>
@@ -172,6 +184,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/loyalty-points-devaluation-inflation-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/loyalty-points-devaluation-inflation-tax/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/loyalty-points-devaluation-inflation-tax/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/macaulay-modified-duration-yield-shock-loss/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/macaulay-modified-duration-yield-shock-loss/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/macaulay-modified-duration-yield-shock-loss/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/margin-call-leverage-liquidation-drop-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/margin-call-leverage-liquidation-drop-cliff/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/margin-call-leverage-liquidation-drop-cliff/methods.html</loc></url>
@@ -181,6 +196,12 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/median-voter-theorem-two-party-pull/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/median-voter-theorem-two-party-pull/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/median-voter-theorem-two-party-pull/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/merton-optimal-consumption-risky-allocation/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/merton-optimal-consumption-risky-allocation/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/merton-optimal-consumption-risky-allocation/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/merton-structural-default-distance-sigma/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/merton-structural-default-distance-sigma/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/merton-structural-default-distance-sigma/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/modern-portfolio-two-asset-correlation/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/modern-portfolio-two-asset-correlation/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/modern-portfolio-two-asset-correlation/methods.html</loc></url>
@@ -229,6 +250,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/remittance-corridor-africa-latam/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/remittance-corridor-africa-latam/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/remittance-corridor-africa-latam/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/renewal-reward-fleet-replacement-age-opt/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/renewal-reward-fleet-replacement-age-opt/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/renewal-reward-fleet-replacement-age-opt/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/rent-vs-buy-5-percent-unrecoverable-rule/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/rent-vs-buy-5-percent-unrecoverable-rule/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/rent-vs-buy-5-percent-unrecoverable-rule/methods.html</loc></url>
@@ -268,6 +292,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/shrinkflation-unit-price-stealth-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/shrinkflation-unit-price-stealth-audit/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/shrinkflation-unit-price-stealth-audit/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/sinking-fund-depreciation-vs-straight-line/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/sinking-fund-depreciation-vs-straight-line/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/sinking-fund-depreciation-vs-straight-line/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/smed-changeover-batch-size-oee-loss/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/smed-changeover-batch-size-oee-loss/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/smed-changeover-batch-size-oee-loss/methods.html</loc></url>
@@ -304,6 +331,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/var-vs-expected-shortfall-fat-tail-blindspot/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/var-vs-expected-shortfall-fat-tail-blindspot/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/var-vs-expected-shortfall-fat-tail-blindspot/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/vasicek-mean-reverting-rate-half-life-drift/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/vasicek-mean-reverting-rate-half-life-drift/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/vasicek-mean-reverting-rate-half-life-drift/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/volatility-drag-geometric-vs-arithmetic-cagr/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/volatility-drag-geometric-vs-arithmetic-cagr/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/volatility-drag-geometric-vs-arithmetic-cagr/methods.html</loc></url>

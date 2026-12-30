@@ -34,6 +34,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/bloom-filter-false-positive-memory-magic/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/bloom-filter-false-positive-memory-magic/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/bloom-filter-false-positive-memory-magic/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/boyer-moore-string-search-alphabet-skip-gain/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/boyer-moore-string-search-alphabet-skip-gain/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/boyer-moore-string-search-alphabet-skip-gain/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/buffon-needle-pi-drop-crossing-probability/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/buffon-needle-pi-drop-crossing-probability/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/buffon-needle-pi-drop-crossing-probability/methods.html</loc></url>
@@ -46,6 +49,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/central-limit-theorem-dice-bell-curve/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/central-limit-theorem-dice-bell-curve/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/central-limit-theorem-dice-bell-curve/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/chernoff-hoeffding-tail-bound-sample-cliff/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/chernoff-hoeffding-tail-bound-sample-cliff/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/chernoff-hoeffding-tail-bound-sample-cliff/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/chinchilla-llm-compute-optimal-tokens-ratio/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/chinchilla-llm-compute-optimal-tokens-ratio/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/chinchilla-llm-compute-optimal-tokens-ratio/methods.html</loc></url>
@@ -133,6 +139,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/five-nines-uptime-downtime-minutes-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/five-nines-uptime-downtime-minutes-clock/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/five-nines-uptime-downtime-minutes-clock/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/flajolet-martin-hash-trailing-zeros-count/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/flajolet-martin-hash-trailing-zeros-count/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/flajolet-martin-hash-trailing-zeros-count/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/fourier-square-wave-gibbs-9pct-overshoot/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/fourier-square-wave-gibbs-9pct-overshoot/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/fourier-square-wave-gibbs-9pct-overshoot/methods.html</loc></url>
@@ -142,6 +151,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/galton-board-binomial-peg-bell-curve/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/galton-board-binomial-peg-bell-curve/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/galton-board-binomial-peg-bell-curve/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/galton-watson-branching-extinction-prob/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/galton-watson-branching-extinction-prob/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/galton-watson-branching-extinction-prob/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/gamblers-ruin-asymmetric-casino-walk/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/gamblers-ruin-asymmetric-casino-walk/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/gamblers-ruin-asymmetric-casino-walk/methods.html</loc></url>
@@ -217,12 +229,18 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/kaprekar-6174-four-digit-routine-steps/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/kaprekar-6174-four-digit-routine-steps/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/kaprekar-6174-four-digit-routine-steps/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/karatsuba-multiply-n1585-big-int-crossover/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/karatsuba-multiply-n1585-big-int-crossover/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/karatsuba-multiply-n1585-big-int-crossover/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/kingman-queue-hockey-stick-80pct-wall/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/kingman-queue-hockey-stick-80pct-wall/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/kingman-queue-hockey-stick-80pct-wall/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/koch-snowflake-infinite-edge-finite-area/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/koch-snowflake-infinite-edge-finite-area/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/koch-snowflake-infinite-edge-finite-area/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/lamport-vector-clock-metadata-n-node-growth/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/lamport-vector-clock-metadata-n-node-growth/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/lamport-vector-clock-metadata-n-node-growth/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/landauer-limit-minimum-energy-to-erase/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/landauer-limit-minimum-energy-to-erase/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/landauer-limit-minimum-energy-to-erase/methods.html</loc></url>
@@ -244,6 +262,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/lsm-tree-write-amplification-leveled-tiers/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/lsm-tree-write-amplification-leveled-tiers/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/lsm-tree-write-amplification-leveled-tiers/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/lz77-sliding-window-compression-ratio-limit/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/lz77-sliding-window-compression-ratio-limit/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/lz77-sliding-window-compression-ratio-limit/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/markov-absorbing-chain-expected-steps-math/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/markov-absorbing-chain-expected-steps-math/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/markov-absorbing-chain-expected-steps-math/methods.html</loc></url>
@@ -301,6 +322,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pigeonhole-lossless-compression-impossible/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pigeonhole-lossless-compression-impossible/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pigeonhole-lossless-compression-impossible/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pollard-rho-discrete-log-sqrt-p-steps-wall/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pollard-rho-discrete-log-sqrt-p-steps-wall/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pollard-rho-discrete-log-sqrt-p-steps-wall/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/power-of-two-choices-load-balance-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/power-of-two-choices-load-balance-cliff/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/power-of-two-choices-load-balance-cliff/methods.html</loc></url>
@@ -322,6 +346,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/raid-rebuild-ure-silent-failure-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/raid-rebuild-ure-silent-failure-cliff/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/raid-rebuild-ure-silent-failure-cliff/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/ramsey-party-problem-clique-combinatorial/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/ramsey-party-problem-clique-combinatorial/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/ramsey-party-problem-clique-combinatorial/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/reed-solomon-erasure-coding-vs-3x-replica/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/reed-solomon-erasure-coding-vs-3x-replica/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/reed-solomon-erasure-coding-vs-3x-replica/methods.html</loc></url>
@@ -427,6 +454,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/universal-scalability-law-gunther-retro/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/universal-scalability-law-gunther-retro/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/universal-scalability-law-gunther-retro/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/viterbi-hmm-decoding-trellis-vs-brute-force/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/viterbi-hmm-decoding-trellis-vs-brute-force/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/viterbi-hmm-decoding-trellis-vs-brute-force/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/wafer-yield-murphy-defect-die-size-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/wafer-yield-murphy-defect-die-size-cliff/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/wafer-yield-murphy-defect-die-size-cliff/methods.html</loc></url>
