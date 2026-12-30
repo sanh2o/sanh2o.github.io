@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://sanh2o.github.io/open-calc-mobility/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ackerman-bicycle-slip-angle-understeer-grad/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ackerman-bicycle-slip-angle-understeer-grad/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ackerman-bicycle-slip-angle-understeer-grad/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/ackermann-steering-turning-radius-wheelbase/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/ackermann-steering-turning-radius-wheelbase/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/ackermann-steering-turning-radius-wheelbase/methods.html</loc></url>
@@ -46,6 +49,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/av-lidar-fog-koschmieder-range-collapse/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/av-lidar-fog-koschmieder-range-collapse/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/av-lidar-fog-koschmieder-range-collapse/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ballistic-parachute-canopy-descent-terminal-v/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ballistic-parachute-canopy-descent-terminal-v/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/ballistic-parachute-canopy-descent-terminal-v/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bi-elliptic-vs-hohmann-orbit-transfer-1194/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bi-elliptic-vs-hohmann-orbit-transfer-1194/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bi-elliptic-vs-hohmann-orbit-transfer-1194/methods.html</loc></url>
@@ -103,6 +109,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/dabbawala-six-sigma-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/dabbawala-six-sigma-audit/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/dabbawala-six-sigma-audit/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/davis-railway-rolling-aero-resistance-crossover/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/davis-railway-rolling-aero-resistance-crossover/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/davis-railway-rolling-aero-resistance-crossover/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/elevator-height-core-penalty/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/elevator-height-core-penalty/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/elevator-height-core-penalty/methods.html</loc></url>
@@ -148,12 +157,18 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/freight-truck-axle-load-fourth-power-pavement/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/freight-truck-axle-load-fourth-power-pavement/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/freight-truck-axle-load-fourth-power-pavement/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/froude-propeller-disk-momentum-thrust-eff/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/froude-propeller-disk-momentum-thrust-eff/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/froude-propeller-disk-momentum-thrust-eff/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/funicular-counterbalance-grade-motor-kw/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/funicular-counterbalance-grade-motor-kw/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/funicular-counterbalance-grade-motor-kw/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/green-wave-traffic-signal-offset-speed/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/green-wave-traffic-signal-offset-speed/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/green-wave-traffic-signal-offset-speed/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/greenberg-logarithmic-tunnel-traffic-capacity/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/greenberg-logarithmic-tunnel-traffic-capacity/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/greenberg-logarithmic-tunnel-traffic-capacity/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/greenshields-traffic-flow-capacity-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/greenshields-traffic-flow-capacity-cliff/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/greenshields-traffic-flow-capacity-cliff/methods.html</loc></url>
@@ -181,6 +196,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/highway-weaving-lane-change-turbulence-cap/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/highway-weaving-lane-change-turbulence-cap/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/highway-weaving-lane-change-turbulence-cap/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/hohmann-plane-change-inclination-delta-v-wall/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/hohmann-plane-change-inclination-delta-v-wall/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/hohmann-plane-change-inclination-delta-v-wall/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/hydrofoil-lift-drag-power-crossover-knots/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/hydrofoil-lift-drag-power-crossover-knots/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/hydrofoil-lift-drag-power-crossover-knots/methods.html</loc></url>
@@ -214,6 +232,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/millennium-bridge-lateral-pedestrian-lockin/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/millennium-bridge-lateral-pedestrian-lockin/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/millennium-bridge-lateral-pedestrian-lockin/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/newell-simplified-kinematic-wave-platoon-gap/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/newell-simplified-kinematic-wave-platoon-gap/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/newell-simplified-kinematic-wave-platoon-gap/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/panama-canal-drought-detour-math/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/panama-canal-drought-detour-math/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/panama-canal-drought-detour-math/methods.html</loc></url>
@@ -253,6 +274,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/regenerative-braking-kinetic-recovery-limit/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/regenerative-braking-kinetic-recovery-limit/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/regenerative-braking-kinetic-recovery-limit/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/reynolds-magnavox-hovercraft-skirt-air-cushion/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/reynolds-magnavox-hovercraft-skirt-air-cushion/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/reynolds-magnavox-hovercraft-skirt-air-cushion/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/roundabout-gap-acceptance-capacity-siegloch/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/roundabout-gap-acceptance-capacity-siegloch/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/roundabout-gap-acceptance-capacity-siegloch/methods.html</loc></url>
@@ -328,6 +352,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/truck-rollover-static-stability-factor-ssf/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/truck-rollover-static-stability-factor-ssf/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/truck-rollover-static-stability-factor-ssf/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/tsiolkovsky-gravity-loss-launch-pitch-drag/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/tsiolkovsky-gravity-loss-launch-pitch-drag/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/tsiolkovsky-gravity-loss-launch-pitch-drag/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/tsiolkovsky-multistage-rocket-payload-ratio/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/tsiolkovsky-multistage-rocket-payload-ratio/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/tsiolkovsky-multistage-rocket-payload-ratio/methods.html</loc></url>
@@ -337,6 +364,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/tunnel-ventilation-piston-vs-jet-fan-power/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/tunnel-ventilation-piston-vs-jet-fan-power/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/tunnel-ventilation-piston-vs-jet-fan-power/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/underwood-exponential-freeway-speed-density/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/underwood-exponential-freeway-speed-density/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/underwood-exponential-freeway-speed-density/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-delivery-cargo-bike-vs-van-stop-math/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-delivery-cargo-bike-vs-van-stop-math/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/urban-delivery-cargo-bike-vs-van-stop-math/methods.html</loc></url>

@@ -10,6 +10,7 @@
   <url><loc>https://sanh2o.github.io/wander/a-weighting-dba-vs-dbc-bass-blindspot/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/aareylifecycleaudit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/ab-test-sample-size-minimum-detectable-lift/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/abbe-number-achromatic-lens-dispersion-gap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/ac-24c-default-saving/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/ac-skin-effect-copper-depth-frequency-ohms/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/ackermann-steering-turning-radius-wheelbase/</loc></url>
@@ -30,6 +31,8 @@
   <url><loc>https://sanh2o.github.io/wander/airport-holding-pattern-stack-fuel-burn-min/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/airport-immigration-queue-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/airship-buoyancy-helium-vs-hydrogen-lift-m3/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/airy-isostasy-mountain-crustal-root-depth/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/akerlof-lemons-adverse-selection-unravel/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/al-biruni-mountain-dip-earth-radius-sensitivity/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/alang-steel-share/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/albedo-ice-feedback-radiative-forcing-w/</loc></url>
@@ -40,6 +43,7 @@
   <url><loc>https://sanh2o.github.io/wander/all-you-can-eat-buffet-break-even-plate/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/allometric-bone-strength-why-giants-snap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/allometric-kleiber-3-4-drug-dose-scaling/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/almgren-chriss-optimal-liquidation-tradeoff/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/altitude-marathon-drafting-physics/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/altitude-oxygen-barometric-boiling-point/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/altman-z-score-manufacturing-distress-band/</loc></url>
@@ -79,9 +83,12 @@
   <url><loc>https://sanh2o.github.io/wander/archimedes-burning-mirror-parabolic-flux/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/archimedes-death-ray-mirror-focus-myth/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/archimedes-screw-lift-volume-pitch-angle/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/archimedes-screw-pitch-tilt-water-lift-lps/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/argentina-inflation-note-half-life/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/arithmetic-coding-sub-bit-symbol-pack/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/arrhenius-battery-polymer-thermal-aging-law/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/arrhenius-concrete-alkali-silica-expansion/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/arrow-pratt-risk-aversion-certainty-equiv/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/assembly-line-takt-time-balancing-loss/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/asteroid-impact-crater-energy-ledger/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/astrolabe-stereographic-projection-altitude/</loc></url>
@@ -99,10 +106,14 @@
   <url><loc>https://sanh2o.github.io/wander/autonomous-platoon-headway-highway-gain/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/autonomous-taxi-deadhead-vmt-paradox/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/av-lidar-fog-koschmieder-range-collapse/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/averch-johnson-rate-of-return-gold-plating/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/avrami-polymer-crystallization-sigmoid-rate/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/axial-precession-25772yr-north-star-map/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/ayurveda-atlas/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/ayurvedic-alkaloid-dose-variance-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/b-tree-vs-binary-tree-disk-io-depth-law/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/b-tree-vs-bplus-tree-fanout-disk-io-depth/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/bachelier-vs-black-negative-oil-option-price/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/backgammon-doubling-cube-25pct-take-point/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bail-failure-to-appear-base-rate-trap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bakers-percentage-hydration-crumb-density/</loc></url>
@@ -141,8 +152,10 @@
   <url><loc>https://sanh2o.github.io/wander/berksons-paradox-hospital-selection-trap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bernoulli-venturi-pipe-pressure-cavitation/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bertrand-box-paradox-gold-coin-two-thirds/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/bessel-ellipsoid-geodetic-vs-geocentric-lat/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/best-of-7-series-underdog-upset-probability/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bharatabhashaatlas/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/bi-elliptic-vs-hohmann-orbit-transfer-1194/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bicycle-aerodynamic-drag-upright-vs-aero/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bicycle-chain-gear-inches-cadence-speed-law/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bicycle-pedal-cadence-crank-torque-knee-load/</loc></url>
@@ -165,7 +178,9 @@
   <url><loc>https://sanh2o.github.io/wander/bmi-vs-trefethen-new-bmi-height-exponent/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/board-marks-33-spike/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/body-surface-area-mosteller-pediatric-dose/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/bohr-effect-hemoglobin-p50-acidosis-o2-drop/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/boiling-egg-yolk-fourier-heat-clock/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/boiteux-peak-load-utility-capacity-tariff/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bolt-torque-preload-friction-uncertainty/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bombardier-beetle-100c-quinone-pulse-jet/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bond-duration-rate-shock-cliff/</loc></url>
@@ -178,6 +193,7 @@
   <url><loc>https://sanh2o.github.io/wander/border-crossing-backup/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/borewell-depth-power-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bouncing-ball-cor-infinite-bounces-finite/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/bowen-ratio-sensible-vs-latent-desert-flux/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/boyer-moore-string-search-alphabet-skip-gain/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bpe-tokenizer-fertility-indic-latin-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bradley-terry-round-robin-upset-variance/</loc></url>
@@ -190,6 +206,7 @@
   <url><loc>https://sanh2o.github.io/wander/brune-reservoir-trap-efficiency-capacity-inflow/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/brunt-vaisala-buoyancy-oscillation-lee-waves/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bubble-wrap-pop-acoustic-decibel-energy/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/buchanan-tullock-constitutional-decision-cost/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/budyko-aridity-index-runoff-collapse-curve/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/buffon-needle-pi-drop-crossing-probability/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/buffons-needle-dropping-sticks-for-pi/</loc></url>
@@ -202,6 +219,7 @@
   <url><loc>https://sanh2o.github.io/wander/bus-bunching-headway-instability-sim/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bus-rapid-transit-passing-lane-saturation/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/butler-volmer-electrode-exchange-current-loss/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/byerlee-rock-friction-fault-slip-pore-stress/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/bystander-aed-survival-minute-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/cable-ampacity-voltage-drop-i2r-sizing/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/cable-car-gondola-vs-hill-bus-energy/</loc></url>
@@ -209,6 +227,7 @@
   <url><loc>https://sanh2o.github.io/wander/cache-hit-rate-99-vs-95-latency-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/caffeine-half-life-midnight-blood-math/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/callable-bond-negative-convexity-yield-worst/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/calmar-vs-sortino-downside-drawdown-ratio/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/calories-burned-running-vs-walking-mile/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/campfire-radiant-heat-inverse-square-step/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/canada-age-healthcare-spending-wave/</loc></url>
@@ -244,6 +263,7 @@
   <url><loc>https://sanh2o.github.io/wander/cemetery-vs-cremation-urban-land-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/central-limit-theorem-dice-bell-curve/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/centrifugal-pump-affinity-laws-speed-cube/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/chandrasekhar-white-dwarf-degeneracy-144/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/cheap-calorie-affordability-trap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/cheese-making-curd-yield-van-slyke-milk-ratio/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/cheetah-sprint-overheating-thermal-runaway/</loc></url>
@@ -255,6 +275,7 @@
   <url><loc>https://sanh2o.github.io/wander/chess-tablebase-syzygy-endgame-piece-blowup/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/chessboard-64-squares-wheat-doubling-mass/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/chezy-river-meander-wavelength-width-ratio/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/child-pugh-cirrhosis-bilirubin-albumin-class/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/chinchilla-llm-compute-optimal-tokens-ratio/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/chladni-sand-plate-nodal-eigenmode-hz/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/chocolate-coffee-altitude-squeeze/</loc></url>
@@ -270,6 +291,7 @@
   <url><loc>https://sanh2o.github.io/wander/citizens-assembly-stratified-sampling-moe/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/clarinet-closed-pipe-odd-harmonics-only/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/class-action-coupon-fee-to-payout-ratio/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/claude-liquefaction-hydrogen-ortho-para-kwh/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/clausius-clapeyron-7pct-per-c-rain-surge/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/clausius-rankine-ammonia-chiller-cop-drop/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/clean-cooking-firewood-hours-tax/</loc></url>
@@ -333,12 +355,14 @@
   <url><loc>https://sanh2o.github.io/wander/cosmic-ray-bit-flip-ram-ecc-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/cotton-tote-vs-plastic-bag-break-even/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/count-min-sketch-hash-width-overcount-bound/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/count-min-sketch-heavy-hitter-error-kb/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/coupon-collector-last-card-pain-curve/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/coupon-collector-n-harmonic-expected-draws/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/court-appeal-cascade-false-conviction-rate/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/court-pendency-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/covered-interest-parity-fx-forward-math/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/cramer-lundberg-insurer-ruin-safety-loading/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/crc32-polynomial-burst-error-detection-prob/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/creatinine-anion-gap-winter-compensation/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/credit-card-minimum-payment-debt-trap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/credit-card-rewards-reverse-subsidy/</loc></url>
@@ -360,14 +384,17 @@
   <url><loc>https://sanh2o.github.io/wander/cycling-climbing-watts-per-kg-gravity-wall/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/dabbawala-six-sigma-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/dandelion-seed-vortex-ring-flight-km/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/darcy-seepage-earth-dam-phreatic-line-flow/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/darcy-weisbach-pipe-biofilm-roughness-head/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/dark-building-automation-myth/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/dark-store-10min-math/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/data-centre-waste-heat-district-match/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/datacenter-pue-cooling-overhead-watts-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/datacentre-water-india/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/davenport-diagram-buffer-line-acid-base-meq/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/dc-microgrid-12v-vs-48v-copper-mass-ratio/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/dead-sea-buoyancy-salinity-float-margin/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/deborah-number-viscoelastic-polymer-relax/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/decibel-two-chainsaws-plus-3db-trap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/decompression-henry-law-nitrogen-stop-math/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/decoy-effect-popcorn-pricing-asymmetry/</loc></url>
@@ -375,6 +402,7 @@
   <url><loc>https://sanh2o.github.io/wander/deep-archive-bit-rot-storage-half-life/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/deep-frying-oil-uptake-moisture-vapor-porosity/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/deep-ocean-mariana-crush-pressure-wall/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/demsetz-franchise-bidding-natural-monopoly/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/dendrochronology-tree-ring-crossdate-odd/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/dennard-scaling-death-dark-silicon-watts/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/deposit-forfeit-rate/</loc></url>
@@ -384,6 +412,7 @@
   <url><loc>https://sanh2o.github.io/wander/diagnostic-snout-spin-pre-post-odds-shift/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/dialysis-chair-gap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/didgeridoo-vocal-tract-formant-drone-math/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/diesel-cutoff-ratio-thermal-efficiency-drop/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/diesel-genset-shadow-grid/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/differential-privacy-epsilon-laplace-noise/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/diffie-hellman-modexp-trapdoor-asymmetry/</loc></url>
@@ -393,6 +422,7 @@
   <url><loc>https://sanh2o.github.io/wander/dishwasher-vs-handwash-thermo-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/district-cooling-vs-split-ac/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/district-heating-pipe-radius-heat-loss-scale/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/dittus-boelter-turbulent-pipe-nusselt-htc/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/doctor-ratio-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/doggerland-dwaraka-postglacial-submergence/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/dolby-inverse-square-concert-spl-distance-db/</loc></url>
@@ -427,6 +457,7 @@
   <url><loc>https://sanh2o.github.io/wander/ecg-qtc-bazett-vs-fridericia-heart-rate-trap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/eclipse-temple-closures/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/economic-order-quantity-quantity-discount-cliff/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/eddington-luminosity-star-radiation-cap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/effective-rate-of-protection-value-added/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/egyptian-nilometer-sha-slope-silt-accretion/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/ekman-spiral-wind-45deg-ocean-transport/</loc></url>
@@ -440,6 +471,7 @@
   <url><loc>https://sanh2o.github.io/wander/elevator-lobby-wait-tall-building-core/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/elevator-look-vs-fcfs-shaft-travel-ratio/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/elevator-round-trip-time-lobby-handling-cap/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/elevator-round-trip-time-sky-lobby-floors/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/ellora-kailasa-quarry-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/elo-rating-win-probability-400-point-curve/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/emergency-fund-runway-months-expense-cut/</loc></url>
@@ -477,6 +509,7 @@
   <url><loc>https://sanh2o.github.io/wander/ewaste-gold-ore-grade-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/executablestandards/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/expense-ratio-1pct-fee-30yr-wealth-bite/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/exponential-backoff-full-jitter-retry-wait/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/exponential-backoff-full-jitter-retry/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/exponential-lily-pad-pond-half-full-day/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/extended-warranty-expected-value-trap/</loc></url>
@@ -490,6 +523,7 @@
   <url><loc>https://sanh2o.github.io/wander/fastag-queue-physics/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/fdm-3d-printing-layer-height-time-roughness/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/fermi-piano-tuners-chicago-error-cancel/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/ferranti-effect-unloaded-hv-line-voltage-rise/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/ferry-turnaround-ramp-lanes-hourly-cars/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/fever-basal-metabolic-van-t-hoff-burn/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/fft-nlogn-vs-dft-n-squared-audio-speedup/</loc></url>
@@ -498,6 +532,7 @@
   <url><loc>https://sanh2o.github.io/wander/fick-lung-diffusion-membrane-thickness-hypoxia/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/fick-packaging-moisture-barrier-shelf-life/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/fick-principle-dialysis-clearance-blood-flow/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/fickian-estuary-salt-wedge-intrusion-length/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/fifo-vs-lifo-inflation-phantom-profit-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/film-aspect-ratio-letterbox-pixel-waste/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/film-title-length-decades/</loc></url>
@@ -524,6 +559,8 @@
   <url><loc>https://sanh2o.github.io/wander/forensic-dna-database-trawl-false-match/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/fourier-square-wave-gibbs-9pct-overshoot/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/fptp-vs-pr-seat-distortion-index/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/francis-vs-kaplan-hydro-specific-speed-ns/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/frank-starling-preload-stroke-volume-plateau/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/fraser-presymptomatic-isolation-control-r0/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/free-returns-reverse-logistics-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/free-shipping-threshold-cart-padding-ev/</loc></url>
@@ -531,12 +568,14 @@
   <url><loc>https://sanh2o.github.io/wander/freemium-whale-pareto-revenue-split/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/freight-rail-vs-diesel-truck-ton-km-energy/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/freight-truck-axle-load-fourth-power-pavement/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/freundlich-soil-pesticide-sorption-leach-kd/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/fridge-door-open-enthalpy-myth/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/friendship-paradox-friends-more-popular/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/friendship-paradox-hub-oversampling/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/fsiatlas/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/fuel-cell-nernst-voltage-gibbs-efficiency/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/full-moon-er-admissions-myth-power/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/funicular-counterbalance-grade-motor-kw/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/gacha-lootbox-pity-timer-expected-pulls/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/gale-shapley-deferred-acceptance-gap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/galileo-square-cube-ant-vs-elephant-drop/</loc></url>
@@ -545,6 +584,7 @@
   <url><loc>https://sanh2o.github.io/wander/galvanic-corrosion-cathode-anode-area-ratio/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/gamblers-ruin-asymmetric-casino-walk/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/ganeshotsav-river-load/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/garman-klass-ohlc-volatility-estimator-gain/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/gazette-velocity/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/gdp-broken-window-disaster-distortion/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/gear-train-ratio-torque-rpm-backlash-math/</loc></url>
@@ -559,7 +599,9 @@
   <url><loc>https://sanh2o.github.io/wander/german-tank-problem-serial-number-est/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/gerrymandering-efficiency-gap-math/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/giant-sequoia-water-capillary-suction/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/gibbs-thomson-ice-cream-crystal-melting-drop/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/giffen-good-budget-constraint-paradox/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/gilbert-shapiro-patent-breadth-vs-length/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/gini-lorenz-curve-quintile-transfer-index/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/glacial-lake-outburst-glof-wave-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/glacier-albedo-soot-melt-multiplier/</loc></url>
@@ -571,11 +613,14 @@
   <url><loc>https://sanh2o.github.io/wander/global-nitrate-unit-trap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/global-stair-code-divergence/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/globalfloodbench/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/glosten-milgrom-informed-trader-spread-jump/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/gold-jewelry-making-charge-spread-trap/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/goldblatt-renovascular-hypertension-drop-mmhg/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/golden-ratio-fibonacci-binet-convergence/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/goldilocks-habitable-zone-stellar-luminosity/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/goldman-hodgkin-katz-membrane-depolarize-mv/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/golf-ball-dimples-drag-crisis-distance/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/gompertz-makeham-human-mortality-doubling/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/gordon-growth-terminal-value-sensitivity/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/gossip-protocol-epidemic-broadcast-rounds/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/gps-relativity-drift-11km-per-day-clock/</loc></url>
@@ -597,6 +642,7 @@
   <url><loc>https://sanh2o.github.io/wander/gregorian-10day-skip-rent-math/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/grid-inertia-blackout-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/grid-inertia-rocof-frequency-nadir-seconds/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/grid-short-circuit-scr-inverter-stiffness/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/grid-transformer-lead-time-queue/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/gridatlas/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/griffith-brittle-fracture-crack-stress-sqrt/</loc></url>
@@ -626,6 +672,7 @@
   <url><loc>https://sanh2o.github.io/wander/harmonic-stacking-overhang-infinite-bridge/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/harris-benedict-bmr-vs-exercise-calorie-gap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/hash-table-load-factor-probe-explosion/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/hawkeye-tennis-line-call-sigma-challenge/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/hba1c-glycation-clock-red-cell-lifespan-bias/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/heap-leaching-shrinking-core-copper-gold/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/heaps-law-vocabulary-growth-token-corpus/</loc></url>
@@ -633,6 +680,7 @@
   <url><loc>https://sanh2o.github.io/wander/hearing-decibel-osha-3db-exchange-time-cut/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/heat-exchanger-lmtd-counterflow-vs-parallel/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/heat-hours-cycling-ceiling/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/heat-pipe-capillary-wick-boiling-watt-limit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/heat-pump-carnot-cop-subzero-cold-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/heat-pump-vs-gas-canada/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/heatstroke-undercount/</loc></url>
@@ -648,6 +696,7 @@
   <url><loc>https://sanh2o.github.io/wander/herfindahl-hhi-merger-monopoly-jump/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/heron-aeolipile-steam-reaction-torque-rpm/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/hertz-contact-stress-ball-bearing-pitting/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/heyman-masonry-arch-minimum-thickness-107/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/hick-hyman-choice-menu-paralysis-log2/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/high-dimensional-sphere-volume-vanishes/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/high-speed-rail-vs-flight-door-to-door-km/</loc></url>
@@ -660,10 +709,13 @@
   <url><loc>https://sanh2o.github.io/wander/hilbert-hotel-cardinality-countable-infinities/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/hilbertskitchen/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/hilbertswardrobe/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/hill-muscle-force-velocity-power-peak-30pct/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/hillslope-landslide-pore-pressure-safety-factor/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/himalayan-glof-exposure/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/hindi-song-literal-physics-audit/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/ho-stoll-dealer-inventory-bid-ask-spread/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/hohmann-transfer-earth-to-mars-delta-v-clock/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/holliday-segar-421-pediatric-iv-fluid-ml/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/home-inverter-losses/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/honey-water-activity-never-spoils-osmosis/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/honeycomb-hexagonal-wax-economy-math/</loc></url>
@@ -674,6 +726,7 @@
   <url><loc>https://sanh2o.github.io/wander/hospital-hand-hygiene-transmission-r0/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/hospitalsim/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/hotelling-ice-cream-beach-middle-clustering/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/hounsfield-ct-xray-attenuation-hu-tissue/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/household-gold-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/huffman-shannon-english-vs-indic-bits/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/hull-speed-displacement-boat-wave-wall/</loc></url>
@@ -751,6 +804,7 @@
   <url><loc>https://sanh2o.github.io/wander/jakarta-seawall-vs-sinking-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/jan-aushadhi-markup-ladder/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/jantar-mantar-samrat-yantra-shadow-resolution-sec/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/jeans-instability-molecular-cloud-collapse/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/jeans-water-tiruppur/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/jee-seat-odds/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/jet-lag-eastward-vs-westward-asymmetry/</loc></url>
@@ -774,18 +828,22 @@
   <url><loc>https://sanh2o.github.io/wander/keeling-ppm-gigatons-carbon-budget-years/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/kelly-criterion-overbetting-ruin-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/kelvin-helmholtz-shear-cloud-billow-instability/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/kelvin-nanopore-capillary-condensation-rh/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/kenya-mpesa-vs-upi-pix-cost/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/kepler-third-law-exoplanet-transit-period/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/kessler-syndrome-leo-collision-cascade/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/keynesian-open-economy-fiscal-multiplier/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/kingman-queue-hockey-stick-80pct-wall/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/kirpich-watershed-time-of-concentration-min/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/knowledgeatlas/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/koch-snowflake-infinite-edge-finite-area/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/kos-minar-spacing/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/koynaatlas/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/kruithof-kelvin-lux-lighting-comfort-band/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/kumbh-crowd-arithmetic/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/kyle-lambda-order-flow-illiquidity-impact/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/lactate-threshold-anaerobic-oxygen-deficit/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/laffont-tirole-procurement-information-rent/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/lagos-danfo-vs-brt-corridor/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/lagrange-point-l2-jwst-halo-distance/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/lake-harbor-seiche-merian-standing-wave-period/</loc></url>
@@ -795,6 +853,7 @@
   <url><loc>https://sanh2o.github.io/wander/land-title-fragmentation-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/land-value-tax-henry-george-supply-incidence/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/landauer-limit-minimum-energy-to-erase/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/langmuir-adsorption-isotherm-carbon-filter/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/language-ambiguity-clarity-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/language-lexical-similarity-glottochronology/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/language-vitality-generation-decay-clock/</loc></url>
@@ -831,6 +890,7 @@
   <url><loc>https://sanh2o.github.io/wander/llm-synthetic-data-model-collapse-gen/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/loading-bay-double-park-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/logistic-map-feigenbaum-chaos-bifurcation/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/lorenz-cop-glide-district-heat-pump-eff/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/lottery-expected-value-jackpot-paradox/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/loudness-lufs-dynamic-range-compression-db/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/loudness-war-dynamic-range-shrink/</loc></url>
@@ -845,6 +905,7 @@
   <url><loc>https://sanh2o.github.io/wander/lyric-vocabulary-shrink/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/lz77-sliding-window-compression-ratio-limit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/macaulay-modified-duration-yield-shock-loss/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/maccready-glider-speed-to-fly-thermal-polar/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/maglev-eddy-current-drag-peak-speed/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/magnetic-hill-ladakh-dem/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/mahabus/</loc></url>
@@ -879,6 +940,7 @@
   <url><loc>https://sanh2o.github.io/wander/medieval-wind-mill-sail-tip-speed-ratio/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/meld-na-liver-transplant-mortality-score/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/mendelian-hardy-weinberg-carrier-frequency/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/menzerath-altmann-word-clause-length-law/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/mercator-map-area-inflation-secant-squared-law/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/merger-upward-pricing-pressure-upp-diversion/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/merkle-tree-log2-tamper-proof-audit-size/</loc></url>
@@ -892,7 +954,9 @@
   <url><loc>https://sanh2o.github.io/wander/metro-escalator-ceiling/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/metro-station-spacing-access-vs-speed-opt/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/mexico-city-subsidence-pump-clock/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/michaelis-brewing-amylase-mash-temp-maltose/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/michaelis-menten-enzyme-saturation-km-vmax/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/michelson-contrast-optical-mtf-cascade-pct/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/microgrid-island-battery-oversize-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/microgrid-n-minus-1-spinning-reserve-mw/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/microwave-cold-spot-standing-wave/</loc></url>
@@ -915,6 +979,7 @@
   <url><loc>https://sanh2o.github.io/wander/monsoon-whiplash-buffer-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/monte-carlo-pi-sqrt-n-error-convergence/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/monty-hall-n-doors-switching-dominance/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/morris-approximate-counter-8bit-billion-err/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/morse-code-dit-length-zipf-efficiency-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/mortgage-amortization-interest-frontload-trap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/mortgage-prepayment-vs-rate-hike/</loc></url>
@@ -955,6 +1020,7 @@
   <url><loc>https://sanh2o.github.io/wander/nuclear-uranium-enrichment-swu-tail-assay/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/nuclear-xenon-135-poisoning-restart-deadtime/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/nyquist-44khz-cd-audio-aliasing-wall/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/nyquist-ecg-sampling-qrs-notch-fidelity-hz/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/obelisk-gnomon-solar-noon-shadow-length/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/oberth-effect-burn-at-periapsis-energy-gain/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/obsidian-hydration-sqrt-time-dating-micron/</loc></url>
@@ -967,6 +1033,7 @@
   <url><loc>https://sanh2o.github.io/wander/ogallala-aquifer-depletion-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/olbers-paradox-why-night-sky-is-dark/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/olympic-swimming-pool-altitude-and-wave/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/omori-utsu-earthquake-aftershock-decay-days/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/one-road-out-bc/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/open-problem-citation-sleeping-beauty/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/open-vial-wastage/</loc></url>
@@ -985,6 +1052,7 @@
   <url><loc>https://sanh2o.github.io/wander/ostrom-common-pool-sanction-cooperation-tip/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/ostwald-ripening-emulsion-droplet-cube-law/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/otec-ocean-thermal-carnot-pump-wall/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/ottocycle-compression-ratio-knock-efficiency/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/p-hacking-sample-power-trap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/packaging-surface-to-volume-cube-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/pagerank-damping-factor-teleport-converge/</loc></url>
@@ -1032,6 +1100,7 @@
   <url><loc>https://sanh2o.github.io/wander/permafrost-thaw-foundation-pilings-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/phantom-traffic-jam-wave-speed-math/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/pharmacokinetic-steady-state-5-half-lives/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/phi-accrual-failure-detector-heartbeat-phi/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/phoneme-inventory-vs-syllable-length-law/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/photolithography-rayleigh-resolution-euv-limit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/photosynthesis-1-percent-solar-vs-pv/</loc></url>
@@ -1067,10 +1136,13 @@
   <url><loc>https://sanh2o.github.io/wander/power-factor-reactive-var-copper-loss-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/power-of-two-choices-load-balance-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/powerlawatlas/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/poynting-robertson-interplanetary-dust-drag/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/prandtl-induced-drag-aspect-ratio-wingtip/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/prandtl-nusselt-heat-exchanger-fouling-u/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/pressure-cooker-clausius-clapeyron-boil/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/preventive-maintenance-weibull-age-replace/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/price-of-anarchy-selfish-routing-4-3/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/priestley-taylor-wetland-evapotranspiration/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/prime-number-theorem-density-1-over-ln-n/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/prisoners-dilemma-tit-for-tat-discount-delta/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/progressive-tax-bracket-marginal-vs-effective/</loc></url>
@@ -1116,6 +1188,7 @@
   <url><loc>https://sanh2o.github.io/wander/random-ballot-sortition-jury-represent/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/ranked-choice-monotonicity-backfire-sim/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/rankine-vs-brayton-combined-cycle-60pct/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/rawls-veil-of-ignorance-maximin-vs-util/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/rayleigh-scattering-lambda-fourth-blue-sky/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/readability-flesch-kincaid-grade-trap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/reading-saccade-fixation-wpm-ceiling/</loc></url>
@@ -1134,6 +1207,7 @@
   <url><loc>https://sanh2o.github.io/wander/rent-vs-buy-5-percent-unrecoverable-rule/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/reservoir-evaporation-vs-taps/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/reservoir-sampling-stream-uniform-1-over-n/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/reservoir-sampling-vitter-stream-uniform-k/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/restaurant-buffet-spoilage-math/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/retort-canning-f0-botulinum-12d-sterility/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/retroengineering/</loc></url>
@@ -1159,6 +1233,7 @@
   <url><loc>https://sanh2o.github.io/wander/rock-avalanche-sturzstrom-friction-runout/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/rock-paper-scissors-nash-mixed-exploit-ev/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/rocket-equation-tyranny-payload-fraction/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/roll-bid-ask-spread-autocovariance-est/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/roman-aqueduct-gradient-manning-flow/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/roman-aqueduct-inverted-siphon-hoop-stress/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/roman-concrete-arch-thrust-line-voussoir-ratio/</loc></url>
@@ -1171,6 +1246,7 @@
   <url><loc>https://sanh2o.github.io/wander/romanization-phoneme-collapse-ambiguity-bits/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/roofline-model-memory-bound-vs-compute-ai/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/ropeway-corridors-india/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/ross-apt-multifactor-arbitrage-beta-spread/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/rossby-planetary-wave-barotropic-phase-speed/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/rotary-kiln-cement-residence-time-slope-rpm/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/rotating-space-station-coriolis-nausea-rpm/</loc></url>
@@ -1199,13 +1275,16 @@
   <url><loc>https://sanh2o.github.io/wander/sao-paulo-heli-vs-ring-road/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/sapling-survival-math/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/saros-eclipse-18yr-11day-8hr-west-shift/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/savonius-vs-darrieus-tip-speed-ratio-torque/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/scale-invariance-metabolic-kleiber-34/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/school-pickup-queue-spillback/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/schroeder-room-crossover-frequency-acoustics/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/schwarzschild-black-hole-crush-radius/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/scientific-retraction-lag-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/scoville-capsaicin-dilution-burn-math/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/scrabble-tile-point-value-vs-frequency-gap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/scs-curve-number-runoff-impervious-threshold/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/scs-curve-number-urban-impervious-runoff-mm/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/scuba-boyle-law-10m-bar-lung-crush/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/seawater-freezing-point-depression-salinity/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/secretary-problem-37-percent-stopping/</loc></url>
@@ -1247,10 +1326,12 @@
   <url><loc>https://sanh2o.github.io/wander/sidewalk-width-platooning-capacity-math/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/signalcapplay/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/signalized-intersection-webster-cycle-opt/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/silver-meal-heuristic-lumpy-demand-batch/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/simpson-reversal-2x2-confounder-table/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/simpsons-paradox-berkeley-admission-flip/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/simpsons-paradox-in-real-data/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/singing-wine-glass-rim-wet-finger-pitch/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/single-elim-vs-round-robin-matches-upset/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/sinkhole-karst-limestone-dissolution-rate/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/sinking-fund-depreciation-vs-straight-line/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/siphon-atmospheric-10m-vacuum-height-wall/</loc></url>
@@ -1271,6 +1352,8 @@
   <url><loc>https://sanh2o.github.io/wander/smed-changeover-batch-size-oee-loss/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/snakebite-time-to-antivenom/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/snakes-and-ladders-markov-turns-math/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/snell-atmospheric-refraction-sunset-arcmin/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/snell-seismic-pwave-core-shadow-103-142deg/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/snell-window-underwater-97-degree-fish-sky/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/snellen-20-20-vision-arcminute-letter-math/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/snowpack-swe-density-roof-collapse-load/</loc></url>
@@ -1344,6 +1427,7 @@
   <url><loc>https://sanh2o.github.io/wander/stepwell-thermal-physics/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/stevens-power-law-brightness-loudness-exp/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/stigler-regulatory-audit-sampling-detection/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/stiglitz-weiss-credit-rationing-adverse-rate/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/stirling-engine-regenerator-dead-volume-eff/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/stirling-factorial-approximation-error-law/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/stone-voussoir-arch-middle-third-stability/</loc></url>
@@ -1371,10 +1455,12 @@
   <url><loc>https://sanh2o.github.io/wander/sunset-clause-zombie-law-half-life/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/sunset-review-statute-stock-equilibrium/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/supercapacitor-vs-li-ion-energy-power-ragone/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/supercritical-co2-brayton-recompression-eff/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/supermajority-constitutional-gridlock-veto-math/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/surya-siddhanta-year-drift-millennia/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/suv-mass-lethality-physics/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/sverdrup-ocean-gyre-wind-curl-transport/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/swadesh-glottochronology-lexicon-decay-yr/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/tail-latency-fanout-p99-amplification/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/taj-minaret-outward-lean/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/tariff-pass-through-consumer-vs-exporter/</loc></url>
@@ -1413,6 +1499,7 @@
   <url><loc>https://sanh2o.github.io/wander/tipping-inflation-menu-price-illusion/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/tire-hydroplaning-horne-pressure-speed-wall/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/tire-rolling-resistance-pressure-mpg-curve/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/titius-bode-planetary-spacing-log-residuals/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/toaster-toast-butter-side-down-spin/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/toddler-plate-waste-micronutrient-gap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/toilet-flush-gravity-energy-ledger/</loc></url>
@@ -1430,6 +1517,7 @@
   <url><loc>https://sanh2o.github.io/wander/transformer-core-vs-copper-loss-curve/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/transit-festival-decibel-dose-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/transmission-line-catenary-thermal-sag-cliff/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/treap-randomized-bst-expected-depth-logn/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/trebuchet-counterweight-projectile-range/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/treynor-jensen-alpha-information-ratio-skill/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/triage-start-mass-casualty-queue-save/</loc></url>
@@ -1443,11 +1531,13 @@
   <url><loc>https://sanh2o.github.io/wander/tsp-held-karp-dp-vs-brute-force-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/tsunami-deep-ocean-jet-speed-shoaling/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/tsunami-runup-green-law-shoaling-height/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/tuck-blockage-canal-barge-resistance-ratio/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/tullock-rent-seeking-contest-dissipation-pct/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/tunnel-ventilation-piston-vs-jet-fan-power/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/tunnel-vs-ghat-india/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/turbine-blade-larson-miller-creep-life/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/twin-paradox-lorentz-gamma-star-trip/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/two-phase-commit-n-shard-abort-blocking-p/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/two-sided-marketplace-liquidity-match-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/two-wheeler-battery-swap-india/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/twomey-cloud-albedo-aerosol-droplet-brightening/</loc></url>
@@ -1457,6 +1547,7 @@
   <url><loc>https://sanh2o.github.io/wander/typography-line-length-65-char-readability/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/ultra-pure-quartz-spruce-pine-monopoly/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/unicode-utf8-vs-utf16-script-byte-tax-map/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/union-find-inverse-ackermann-disjoint-ops/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/universal-scalability-law-gunther-retro/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/upi-who-pays/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/uranium-lead-zircon-dual-clock-concordia-age/</loc></url>
@@ -1484,19 +1575,23 @@
   <url><loc>https://sanh2o.github.io/wander/ventilator-mechanical-power-gattinoni-jmin/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/venturi-carburetor-bernoulli-pressure-suck/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/venus-flytrap-snap-buckling-energy-math/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/vickrey-bottleneck-morning-commute-schedule/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/vickrey-second-price-auction-truth-math/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/video-bitrate-resolution-4k-vs-1080p-mb/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/viking-sunstone-calcite-polarizer-angle/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/vinyl-grooves-inner-track-distortion/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/violin-helmholtz-slip-stick-rosin-sawtooth/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/vis-viva-comet-perihelion-aphelion-speed/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/viterbi-hmm-decoding-trellis-vs-brute-force/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/vo2-max-cooper-12-minute-run-fitness-math/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/volatility-drag-geometric-vs-arithmetic-cagr/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/volcanic-vei-scale-tambora-vs-st-helens/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/wacc-debt-tax-shield-leverage-sweet-spot/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/wafer-yield-murphy-defect-die-size-cliff/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/wagner-whitin-dynamic-lot-sizing-setup-save/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/walking-vs-running-in-rain-wetness/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/wardrobe-pareto-cost-per-wear-cliff/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/wardrop-user-vs-system-optimal-route-toll/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/wardrunner/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/warehouse-abc-cycle-count-pareto-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/warehouse-slotting-zipf-walk-distance/</loc></url>
@@ -1510,9 +1605,11 @@
   <url><loc>https://sanh2o.github.io/wander/weibull-bathtub-reliability-mtbf-trap/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/weitzman-prices-vs-quantities-slope-wedge/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/wet-bulb-35c-human-sweat-wall/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/weyl-asymptotic-eigenmode-density-concert/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/whale-song-sofar-ocean-waveguide-km/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/whispering-gallery-ellipse-acoustic-focus/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/whistleblower-bounty-retaliation-ev-threshold/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/wieselsberger-ground-effect-ekranoplan-drag/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/wildfire-rothermel-slope-wind-spread-x/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/wind-chill-convective-skin-loss-math/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/wind-shear-hellmann-hub-height-yield-gain/</loc></url>
@@ -1520,6 +1617,7 @@
   <url><loc>https://sanh2o.github.io/wander/wind-turbine-size-cube-vs-square/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/wind-turbine-tip-speed-noise-5th-power/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/window-u-value-single-vs-triple-glaze-kwh/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/wing-loading-stall-speed-flap-clmax-kph/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/winner-curse-common-value-bid-shading/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/wire-drawing-work-hardening-reduction-passes/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/wood-kiln-drying-tangential-shrinkage-warp/</loc></url>
@@ -1529,8 +1627,10 @@
   <url><loc>https://sanh2o.github.io/wander/worldsim/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/wrights-law-solar-battery-nuclear/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/wrong-bottleneck-staffing-paradox/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/yacht-keel-righting-moment-heel-angle-deg/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/yahtzee-five-of-a-kind-three-roll-odds/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/yawning-and-cough-aerosol-ballistics/</loc></url>
+  <url><loc>https://sanh2o.github.io/wander/yule-simon-preferential-attachment-word-tail/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/zeller-congruence-day-of-week-modular-math/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/zero-coupon-bond-convexity-barbell-bullet/</loc></url>
   <url><loc>https://sanh2o.github.io/wander/zigzag-brick-kiln/</loc></url>
