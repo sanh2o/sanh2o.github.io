@@ -52,6 +52,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/ballistic-parachute-canopy-descent-terminal-v/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/ballistic-parachute-canopy-descent-terminal-v/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/ballistic-parachute-canopy-descent-terminal-v/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/barrass-ship-squat-shallow-channel-sinkage/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/barrass-ship-squat-shallow-channel-sinkage/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/barrass-ship-squat-shallow-channel-sinkage/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bi-elliptic-vs-hohmann-orbit-transfer-1194/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bi-elliptic-vs-hohmann-orbit-transfer-1194/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/bi-elliptic-vs-hohmann-orbit-transfer-1194/methods.html</loc></url>
@@ -157,6 +160,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/freight-truck-axle-load-fourth-power-pavement/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/freight-truck-axle-load-fourth-power-pavement/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/freight-truck-axle-load-fourth-power-pavement/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/froude-hull-speed-displacement-wave-wall/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/froude-hull-speed-displacement-wave-wall/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/froude-hull-speed-displacement-wave-wall/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/froude-propeller-disk-momentum-thrust-eff/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/froude-propeller-disk-momentum-thrust-eff/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/froude-propeller-disk-momentum-thrust-eff/methods.html</loc></url>
@@ -178,6 +184,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/helicopter-hover-disk-loading-power-wall/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/helicopter-hover-disk-loading-power-wall/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/helicopter-hover-disk-loading-power-wall/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/helicopter-rankine-momentum-hover-induced-p/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/helicopter-rankine-momentum-hover-induced-p/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/helicopter-rankine-momentum-hover-induced-p/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/helicopter-vortex-ring-state-descent-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/helicopter-vortex-ring-state-descent-cliff/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/helicopter-vortex-ring-state-descent-cliff/methods.html</loc></url>
@@ -211,18 +220,27 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/jet-stream-eastbound-vs-westbound-time-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/jet-stream-eastbound-vs-westbound-time-tax/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/jet-stream-eastbound-vs-westbound-time-tax/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/kutta-joukowski-magnus-cylinder-lift-spin/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/kutta-joukowski-magnus-cylinder-lift-spin/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/kutta-joukowski-magnus-cylinder-lift-spin/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/lagos-danfo-vs-brt-corridor/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/lagos-danfo-vs-brt-corridor/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/lagos-danfo-vs-brt-corridor/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/loading-bay-double-park-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/loading-bay-double-park-tax/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/loading-bay-double-park-tax/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/lwr-kinematic-traffic-shockwave-speed-kph/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/lwr-kinematic-traffic-shockwave-speed-kph/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/lwr-kinematic-traffic-shockwave-speed-kph/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/maccready-glider-speed-to-fly-thermal-polar/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/maccready-glider-speed-to-fly-thermal-polar/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/maccready-glider-speed-to-fly-thermal-polar/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/maglev-eddy-current-drag-peak-speed/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/maglev-eddy-current-drag-peak-speed/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/maglev-eddy-current-drag-peak-speed/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/maneuvering-speed-va-weight-gust-stall-safe/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/maneuvering-speed-va-weight-gust-stall-safe/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/maneuvering-speed-va-weight-gust-stall-safe/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/metro-escalator-ceiling/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/metro-escalator-ceiling/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/metro-escalator-ceiling/methods.html</loc></url>
@@ -259,6 +277,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/phantom-traffic-jam-wave-speed-math/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/phantom-traffic-jam-wave-speed-math/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/phantom-traffic-jam-wave-speed-math/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/prandtl-glauert-subsonic-compressibility-lift/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/prandtl-glauert-subsonic-compressibility-lift/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/prandtl-glauert-subsonic-compressibility-lift/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/prandtl-induced-drag-aspect-ratio-wingtip/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/prandtl-induced-drag-aspect-ratio-wingtip/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/prandtl-induced-drag-aspect-ratio-wingtip/methods.html</loc></url>
@@ -277,6 +298,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/reynolds-magnavox-hovercraft-skirt-air-cushion/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/reynolds-magnavox-hovercraft-skirt-air-cushion/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/reynolds-magnavox-hovercraft-skirt-air-cushion/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/reynolds-pipe-laminar-turbulent-transition/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/reynolds-pipe-laminar-turbulent-transition/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/reynolds-pipe-laminar-turbulent-transition/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/roundabout-gap-acceptance-capacity-siegloch/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/roundabout-gap-acceptance-capacity-siegloch/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/roundabout-gap-acceptance-capacity-siegloch/methods.html</loc></url>
@@ -319,9 +343,15 @@
   <url><loc>https://sanh2o.github.io/open-calc-mobility/speed-breaker-fuel-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/speed-breaker-fuel-tax/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/speed-breaker-fuel-tax/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/stopping-sight-distance-grade-friction-m/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/stopping-sight-distance-grade-friction-m/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/stopping-sight-distance-grade-friction-m/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/street-grid-manhattan-vs-euclidean-ratio/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/street-grid-manhattan-vs-euclidean-ratio/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/street-grid-manhattan-vs-euclidean-ratio/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/strouhal-karman-vortex-shedding-bridge-hz/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/strouhal-karman-vortex-shedding-bridge-hz/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-mobility/strouhal-karman-vortex-shedding-bridge-hz/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/subsonic-turbofan-bypass-propulsive-eff/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/subsonic-turbofan-bypass-propulsive-eff/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-mobility/subsonic-turbofan-bypass-propulsive-eff/methods.html</loc></url>

@@ -19,6 +19,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/b-tree-vs-bplus-tree-fanout-disk-io-depth/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/b-tree-vs-bplus-tree-fanout-disk-io-depth/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/b-tree-vs-bplus-tree-fanout-disk-io-depth/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/barabasi-albert-scale-free-degree-tail-k3/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/barabasi-albert-scale-free-degree-tail-k3/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/barabasi-albert-scale-free-degree-tail-k3/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/base-rate-fallacy-rare-disease-bayes/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/base-rate-fallacy-rare-disease-bayes/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/base-rate-fallacy-rare-disease-bayes/methods.html</loc></url>
@@ -94,6 +97,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/crc32-polynomial-burst-error-detection-prob/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/crc32-polynomial-burst-error-detection-prob/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/crc32-polynomial-burst-error-detection-prob/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/cuckoo-filter-vs-bloom-fingerprint-bits-fpr/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/cuckoo-filter-vs-bloom-fingerprint-bits-fpr/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/cuckoo-filter-vs-bloom-fingerprint-bits-fpr/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/cuckoo-hashing-two-tables-load-threshold/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/cuckoo-hashing-two-tables-load-threshold/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/cuckoo-hashing-two-tables-load-threshold/methods.html</loc></url>
@@ -145,6 +151,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/fermi-piano-tuners-chicago-error-cancel/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/fermi-piano-tuners-chicago-error-cancel/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/fermi-piano-tuners-chicago-error-cancel/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/fft-cooley-tukey-nlogn-vs-dft-n2-speedup/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/fft-cooley-tukey-nlogn-vs-dft-n2-speedup/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/fft-cooley-tukey-nlogn-vs-dft-n2-speedup/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/fft-nlogn-vs-dft-n-squared-audio-speedup/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/fft-nlogn-vs-dft-n-squared-audio-speedup/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/fft-nlogn-vs-dft-n-squared-audio-speedup/methods.html</loc></url>
@@ -157,6 +166,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/flajolet-martin-hash-trailing-zeros-count/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/flajolet-martin-hash-trailing-zeros-count/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/flajolet-martin-hash-trailing-zeros-count/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/floyd-warshall-n3-vs-dijkstra-sparse-graph/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/floyd-warshall-n3-vs-dijkstra-sparse-graph/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/floyd-warshall-n3-vs-dijkstra-sparse-graph/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/fourier-square-wave-gibbs-9pct-overshoot/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/fourier-square-wave-gibbs-9pct-overshoot/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/fourier-square-wave-gibbs-9pct-overshoot/methods.html</loc></url>
@@ -172,6 +184,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/gamblers-ruin-asymmetric-casino-walk/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/gamblers-ruin-asymmetric-casino-walk/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/gamblers-ruin-asymmetric-casino-walk/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/gamblers-ruin-unfair-casino-bankroll-bust/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/gamblers-ruin-unfair-casino-bankroll-bust/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/gamblers-ruin-unfair-casino-bankroll-bust/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/german-tank-problem-serial-number-est/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/german-tank-problem-serial-number-est/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/german-tank-problem-serial-number-est/methods.html</loc></url>
@@ -199,6 +214,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/hamming-7-4-single-bit-error-correction/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/hamming-7-4-single-bit-error-correction/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/hamming-7-4-single-bit-error-correction/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/hamming-code-74-sec-overhead-parity-bits/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/hamming-code-74-sec-overhead-parity-bits/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/hamming-code-74-sec-overhead-parity-bits/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/harmonic-stacking-overhang-infinite-bridge/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/harmonic-stacking-overhang-infinite-bridge/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/harmonic-stacking-overhang-infinite-bridge/methods.html</loc></url>
@@ -298,6 +316,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/martingale-doubling-table-limit-bankrupt/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/martingale-doubling-table-limit-bankrupt/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/martingale-doubling-table-limit-bankrupt/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/master-theorem-divide-conquer-recurrence/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/master-theorem-divide-conquer-recurrence/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/master-theorem-divide-conquer-recurrence/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/merkle-tree-log2-tamper-proof-audit-size/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/merkle-tree-log2-tamper-proof-audit-size/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/merkle-tree-log2-tamper-proof-audit-size/methods.html</loc></url>
@@ -307,6 +328,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/miller-rabin-primality-4-to-the-k-error-drop/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/miller-rabin-primality-4-to-the-k-error-drop/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/miller-rabin-primality-4-to-the-k-error-drop/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/minhash-jaccard-similarity-std-error-k/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/minhash-jaccard-similarity-std-error-k/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/minhash-jaccard-similarity-std-error-k/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/misra-gries-heavy-hitter-stream-counters/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/misra-gries-heavy-hitter-stream-counters/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/misra-gries-heavy-hitter-stream-counters/methods.html</loc></url>
@@ -325,6 +349,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/network-cascade-hub-vs-random/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/network-cascade-hub-vs-random/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/network-cascade-hub-vs-random/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pac-learning-vc-dimension-sample-complexity/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pac-learning-vc-dimension-sample-complexity/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pac-learning-vc-dimension-sample-complexity/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pagerank-damping-factor-teleport-converge/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pagerank-damping-factor-teleport-converge/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/pagerank-damping-factor-teleport-converge/methods.html</loc></url>
@@ -475,6 +502,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/stirling-factorial-approximation-error-law/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/stirling-factorial-approximation-error-law/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/stirling-factorial-approximation-error-law/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/stirling-factorial-approximation-error-pct/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/stirling-factorial-approximation-error-pct/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/stirling-factorial-approximation-error-pct/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/strassen-matrix-multiply-n2807-crossover/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/strassen-matrix-multiply-n2807-crossover/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-patterns-systems/strassen-matrix-multiply-n2807-crossover/methods.html</loc></url>

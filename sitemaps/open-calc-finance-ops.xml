@@ -43,6 +43,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/big-mac-ppp-exchange-rate-misalignment/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/big-mac-ppp-exchange-rate-misalignment/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/big-mac-ppp-exchange-rate-misalignment/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/black-76-commodity-futures-option-pricing/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/black-76-commodity-futures-option-pricing/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/black-76-commodity-futures-option-pricing/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/black-scholes-delta-gamma-convexity-edge/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/black-scholes-delta-gamma-convexity-edge/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/black-scholes-delta-gamma-convexity-edge/methods.html</loc></url>
@@ -67,6 +70,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/cap-table-option-pool-shuffle-founder-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/cap-table-option-pool-shuffle-founder-tax/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/cap-table-option-pool-shuffle-founder-tax/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/capm-security-market-line-beta-alpha-pct/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/capm-security-market-line-beta-alpha-pct/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/capm-security-market-line-beta-alpha-pct/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/cash-after-demonetisation/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/cash-after-demonetisation/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/cash-after-demonetisation/methods.html</loc></url>
@@ -106,6 +112,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/croston-intermittent-demand-stockout-bias/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/croston-intermittent-demand-stockout-bias/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/croston-intermittent-demand-stockout-bias/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/crr-binomial-tree-one-step-delta-hedge/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/crr-binomial-tree-one-step-delta-hedge/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/crr-binomial-tree-one-step-delta-hedge/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/decoy-effect-popcorn-pricing-asymmetry/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/decoy-effect-popcorn-pricing-asymmetry/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/decoy-effect-popcorn-pricing-asymmetry/methods.html</loc></url>
@@ -157,6 +166,12 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/garman-klass-ohlc-volatility-estimator-gain/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/garman-klass-ohlc-volatility-estimator-gain/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/garman-klass-ohlc-volatility-estimator-gain/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/garman-kohlhagen-fx-currency-option-carry/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/garman-kohlhagen-fx-currency-option-carry/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/garman-kohlhagen-fx-currency-option-carry/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/gaussian-var-vs-cvar-expected-shortfall-tail/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/gaussian-var-vs-cvar-expected-shortfall-tail/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/gaussian-var-vs-cvar-expected-shortfall-tail/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/giffen-good-budget-constraint-paradox/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/giffen-good-budget-constraint-paradox/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/giffen-good-budget-constraint-paradox/methods.html</loc></url>
@@ -223,6 +238,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/lintner-dividend-smoothing-target-payout-lag/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/lintner-dividend-smoothing-target-payout-lag/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/lintner-dividend-smoothing-target-payout-lag/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/littles-law-wip-throughput-cycle-time-days/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/littles-law-wip-throughput-cycle-time-days/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/littles-law-wip-throughput-cycle-time-days/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/loyalty-points-devaluation-inflation-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/loyalty-points-devaluation-inflation-tax/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/loyalty-points-devaluation-inflation-tax/methods.html</loc></url>
@@ -238,12 +256,18 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/market-impact-square-root-whale-slippage/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/market-impact-square-root-whale-slippage/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/market-impact-square-root-whale-slippage/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/markowitz-two-asset-min-variance-corr-drop/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/markowitz-two-asset-min-variance-corr-drop/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/markowitz-two-asset-min-variance-corr-drop/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/median-voter-theorem-two-party-pull/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/median-voter-theorem-two-party-pull/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/median-voter-theorem-two-party-pull/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/merton-optimal-consumption-risky-allocation/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/merton-optimal-consumption-risky-allocation/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/merton-optimal-consumption-risky-allocation/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/merton-structural-credit-distance-to-default/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/merton-structural-credit-distance-to-default/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/merton-structural-credit-distance-to-default/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/merton-structural-default-distance-sigma/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/merton-structural-default-distance-sigma/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/merton-structural-default-distance-sigma/methods.html</loc></url>
@@ -265,6 +289,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/ohlsons-o-score-logit-bankruptcy-probability/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/ohlsons-o-score-logit-bankruptcy-probability/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/ohlsons-o-score-logit-bankruptcy-probability/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/okun-law-gdp-growth-unemployment-drop-pp/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/okun-law-gdp-growth-unemployment-drop-pp/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/okun-law-gdp-growth-unemployment-drop-pp/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/option-theta-time-decay-sqrt-t-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/option-theta-time-decay-sqrt-t-cliff/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/option-theta-time-decay-sqrt-t-cliff/methods.html</loc></url>
@@ -292,6 +319,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/purchasing-power-parity-big-mac-balassa-gap/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/purchasing-power-parity-big-mac-balassa-gap/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/purchasing-power-parity-big-mac-balassa-gap/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/put-call-parity-synthetic-arbitrage-gap/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/put-call-parity-synthetic-arbitrage-gap/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-finance-ops/put-call-parity-synthetic-arbitrage-gap/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/real-vs-nominal-fisher-equation-yield-bite/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/real-vs-nominal-fisher-equation-yield-bite/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-finance-ops/real-vs-nominal-fisher-equation-yield-bite/methods.html</loc></url>
