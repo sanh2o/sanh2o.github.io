@@ -52,6 +52,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/ceiling-fan-cools-people-not-rooms/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/ceiling-fan-cools-people-not-rooms/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/ceiling-fan-cools-people-not-rooms/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/claude-liquefaction-hydrogen-ortho-para-kwh/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/claude-liquefaction-hydrogen-ortho-para-kwh/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/claude-liquefaction-hydrogen-ortho-para-kwh/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/clean-cooking-firewood-hours-tax/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/clean-cooking-firewood-hours-tax/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/clean-cooking-firewood-hours-tax/methods.html</loc></url>
@@ -79,6 +82,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/dc-microgrid-12v-vs-48v-copper-mass-ratio/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/dc-microgrid-12v-vs-48v-copper-mass-ratio/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/dc-microgrid-12v-vs-48v-copper-mass-ratio/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/diesel-cutoff-ratio-thermal-efficiency-drop/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/diesel-cutoff-ratio-thermal-efficiency-drop/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/diesel-cutoff-ratio-thermal-efficiency-drop/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/diesel-genset-shadow-grid/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/diesel-genset-shadow-grid/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/diesel-genset-shadow-grid/methods.html</loc></url>
@@ -106,9 +112,15 @@
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/ev-fast-charge-20-to-80-vs-100-taper-clock/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/ev-fast-charge-20-to-80-vs-100-taper-clock/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/ev-fast-charge-20-to-80-vs-100-taper-clock/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/ferranti-effect-unloaded-hv-line-voltage-rise/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/ferranti-effect-unloaded-hv-line-voltage-rise/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/ferranti-effect-unloaded-hv-line-voltage-rise/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/flywheel-kinetic-storage-rim-stress-limit/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/flywheel-kinetic-storage-rim-stress-limit/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/flywheel-kinetic-storage-rim-stress-limit/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/francis-vs-kaplan-hydro-specific-speed-ns/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/francis-vs-kaplan-hydro-specific-speed-ns/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/francis-vs-kaplan-hydro-specific-speed-ns/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/fuel-cell-nernst-voltage-gibbs-efficiency/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/fuel-cell-nernst-voltage-gibbs-efficiency/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/fuel-cell-nernst-voltage-gibbs-efficiency/methods.html</loc></url>
@@ -127,9 +139,15 @@
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/grid-inertia-rocof-frequency-nadir-seconds/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/grid-inertia-rocof-frequency-nadir-seconds/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/grid-inertia-rocof-frequency-nadir-seconds/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/grid-short-circuit-scr-inverter-stiffness/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/grid-short-circuit-scr-inverter-stiffness/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/grid-short-circuit-scr-inverter-stiffness/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/grid-transformer-lead-time-queue/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/grid-transformer-lead-time-queue/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/grid-transformer-lead-time-queue/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/heat-pipe-capillary-wick-boiling-watt-limit/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/heat-pipe-capillary-wick-boiling-watt-limit/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/heat-pipe-capillary-wick-boiling-watt-limit/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/heat-pump-carnot-cop-subzero-cold-cliff/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/heat-pump-carnot-cop-subzero-cold-cliff/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/heat-pump-carnot-cop-subzero-cold-cliff/methods.html</loc></url>
@@ -184,6 +202,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/llm-prompt-vs-video-stream-energy/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/llm-prompt-vs-video-stream-energy/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/llm-prompt-vs-video-stream-energy/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/lorenz-cop-glide-district-heat-pump-eff/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/lorenz-cop-glide-district-heat-pump-eff/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/lorenz-cop-glide-district-heat-pump-eff/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/lpg-vs-induction-meal/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/lpg-vs-induction-meal/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/lpg-vs-induction-meal/methods.html</loc></url>
@@ -217,6 +238,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/otec-ocean-thermal-carnot-pump-wall/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/otec-ocean-thermal-carnot-pump-wall/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/otec-ocean-thermal-carnot-pump-wall/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/ottocycle-compression-ratio-knock-efficiency/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/ottocycle-compression-ratio-knock-efficiency/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/ottocycle-compression-ratio-knock-efficiency/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/polaroid-malus-law-three-polarizer-paradox/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/polaroid-malus-law-three-polarizer-paradox/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/polaroid-malus-law-three-polarizer-paradox/methods.html</loc></url>
@@ -238,6 +262,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/sand-thermal-battery-energy-density-audit/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/sand-thermal-battery-energy-density-audit/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/sand-thermal-battery-energy-density-audit/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/savonius-vs-darrieus-tip-speed-ratio-torque/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/savonius-vs-darrieus-tip-speed-ratio-torque/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/savonius-vs-darrieus-tip-speed-ratio-torque/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/snell-window-underwater-97-degree-fish-sky/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/snell-window-underwater-97-degree-fish-sky/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/snell-window-underwater-97-degree-fish-sky/methods.html</loc></url>
@@ -292,6 +319,9 @@
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/supercapacitor-vs-li-ion-energy-power-ragone/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/supercapacitor-vs-li-ion-energy-power-ragone/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/supercapacitor-vs-li-ion-energy-power-ragone/methods.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/supercritical-co2-brayton-recompression-eff/</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/supercritical-co2-brayton-recompression-eff/calculator.html</loc></url>
+  <url><loc>https://sanh2o.github.io/open-calc-energy-grid/supercritical-co2-brayton-recompression-eff/methods.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/thermal-mass-phase-change-latent-buffer/</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/thermal-mass-phase-change-latent-buffer/calculator.html</loc></url>
   <url><loc>https://sanh2o.github.io/open-calc-energy-grid/thermal-mass-phase-change-latent-buffer/methods.html</loc></url>
