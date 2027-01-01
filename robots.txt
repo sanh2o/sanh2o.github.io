@@ -260,6 +260,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/sleeper-ev-trucks-india.xml
 Sitemap: https://sanh2o.github.io/sitemaps/sock-dryer-missing-combinatorics.xml
 Sitemap: https://sanh2o.github.io/sitemaps/solar-epbt-sand-to-sun.xml
 Sitemap: https://sanh2o.github.io/sitemaps/solar-pump-water-paradox.xml
+Sitemap: https://sanh2o.github.io/sitemaps/south-asian-media-audit.xml
 Sitemap: https://sanh2o.github.io/sitemaps/space-elevator-taper-ratio-material-wall.xml
 Sitemap: https://sanh2o.github.io/sitemaps/spaced-repetition-forgetting-curve-half-life.xml
 Sitemap: https://sanh2o.github.io/sitemaps/spaghetti-snap-three-pieces-flexural.xml
