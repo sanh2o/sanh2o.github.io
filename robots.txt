@@ -110,6 +110,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/global-flood-bench.xml
 Sitemap: https://sanh2o.github.io/sitemaps/global-nitrate-unit-trap.xml
 Sitemap: https://sanh2o.github.io/sitemaps/global-stair-code-divergence.xml
 Sitemap: https://sanh2o.github.io/sitemaps/gold-jewelry-making-charge-spread-trap.xml
+Sitemap: https://sanh2o.github.io/sitemaps/grat-option-play.xml
 Sitemap: https://sanh2o.github.io/sitemaps/gravity-brick-storage-vs-lithium-mass.xml
 Sitemap: https://sanh2o.github.io/sitemaps/gravity-train-through-earth-42min.xml
 Sitemap: https://sanh2o.github.io/sitemaps/green-steel-cbam-calculator.xml
@@ -135,7 +136,9 @@ Sitemap: https://sanh2o.github.io/sitemaps/hyperinflation-menu-reprint-shoeleath
 Sitemap: https://sanh2o.github.io/sitemaps/india-agri-sim.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-bus-atlas.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-bus-srtu-vs-private.xml
+Sitemap: https://sanh2o.github.io/sitemaps/india-ev-win-win.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-geo-harness.xml
+Sitemap: https://sanh2o.github.io/sitemaps/india-infra-timeline.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-litho-soil.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-monsoon-water.xml
 Sitemap: https://sanh2o.github.io/sitemaps/india-rail-sim.xml
@@ -154,6 +157,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/jet-lag-eastward-vs-westward-asymmetr
 Sitemap: https://sanh2o.github.io/sitemaps/jury-voting-condorcet-competence-cliff.xml
 Sitemap: https://sanh2o.github.io/sitemaps/just-intonation-pythagorean-comma-drift.xml
 Sitemap: https://sanh2o.github.io/sitemaps/kar-kaaran.xml
+Sitemap: https://sanh2o.github.io/sitemaps/kargha.xml
 Sitemap: https://sanh2o.github.io/sitemaps/kelly-criterion-overbetting-ruin-cliff.xml
 Sitemap: https://sanh2o.github.io/sitemaps/kessler-syndrome-leo-collision-cascade.xml
 Sitemap: https://sanh2o.github.io/sitemaps/knowledge-atlas.xml
@@ -204,6 +208,7 @@ Sitemap: https://sanh2o.github.io/sitemaps/open-calc-patterns-systems.xml
 Sitemap: https://sanh2o.github.io/sitemaps/open-calc-time-heritage.xml
 Sitemap: https://sanh2o.github.io/sitemaps/open-calc-water-climate.xml
 Sitemap: https://sanh2o.github.io/sitemaps/Open-Data-Journey.xml
+Sitemap: https://sanh2o.github.io/sitemaps/open-itr.xml
 Sitemap: https://sanh2o.github.io/sitemaps/open-problem-citation-sleeping-beauty.xml
 Sitemap: https://sanh2o.github.io/sitemaps/opendrug-supply-radar.xml
 Sitemap: https://sanh2o.github.io/sitemaps/ore-grade-rock-mountain-audit.xml
